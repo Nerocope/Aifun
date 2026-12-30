@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 原始抓取缓存、运行记录、本地临时产物
+data/raw.json
+data/health.json
+data/collect_report.json
+data/audit_report.json
+data/audit_sample.json
+data/model_bench.json
+data/review_observed.json
+data/review_regression.json
+data/review_queue.json
+data/review_sample.json
+data/gh_homepages.json
+data/labels.json
+
+# 本地预览临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

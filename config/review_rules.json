@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "kind": "rubric",
+  "status": "template_pending_labels",
+  "notes": "不再手写硬规则。流程：读原文 → 写保留理由 → 合并留/删样本归纳 6-8 个内容与体验维度的 rubric → 用带权重的维度分替换 pipeline 里的硬编码打分。字段结构与锚点先留空，labels.json 回来后由 pipeline/calibrate.py 自动填充。",
+  "inputs": {
+    "labels_file": "data/labels.json",
+    "sample_file": "data/review_sample.json",
+    "items_file": "data/items.json",
+    "observed_file": "data/review_observed.json",
+    "regression_file": "data/review_regression.json"
+  },
+  "dimension_template": {
+    "id": "D1",
+    "name": "维度名（中文短词，指向内容或体验，不写封面/标题长度/字数这类表面特征）",
+    "description": "可判定的描述：满足什么算高分、什么算低分，能直接从原文事实判断",
+    "anchors": {
+      "0": "零分锚点：完全没有该特征时是什么样",
+      "full": "满分锚点：该特征最强时是什么样"
+    },
+    "score_range": [0, 5],
+    "weight": 0.0,
+    "evidence_sample_ids": ["依据的标注样本 id"]
+  },
+  "dimensions": [],
+  "scoring": {
+    "formula": "total = 10 * sum(weight_i * score_i / 5)，weight 之和为 1，score_i 取 0~5 整数",
+    "threshold": null,
+    "threshold_note": "判定留/删的总分阈值，由 induce 在标注样本上给出建议值，可用回归结果微调",
+    "rounding": "总分保留 1 位小数",
+    "weights_note": "相对权重，和为 1.0"
+  },
+  "calibration": {
+    "keep_ids": [],
+    "delete_ids": [],
+    "feature_summary": "6-8 个共同特征的收敛说明（含删样本反例如何修正）",
+    "counterexamples": "删样本反例对维度的约束说明"
+  },
+  "regression": {
+    "run_at": "",
+    "sample_count": 0,
+    "agreement_rate": null,
+    "mismatches": []
+  }
+}

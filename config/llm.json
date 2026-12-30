@@ -1,0 +1,50 @@
+{
+  "default": "zhipu-glm-4-flash",
+  "providers": {
+    "zhipu-glm-4-flash": {
+      "label": "智谱 GLM-4-Flash",
+      "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+      "model": "glm-4-flash",
+      "api_key_env": "ZHIPU_API_KEY",
+      "json_mode": true,
+      "free": true,
+      "note": "免费；10条实测10/10成功、均耗时3.8s、JSON全合法；中文自然度一般(含英文专名)"
+    },
+    "zhipu-glm-4.5-flash": {
+      "label": "智谱 GLM-4.5-Flash",
+      "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+      "model": "glm-4.5-flash",
+      "api_key_env": "ZHIPU_API_KEY",
+      "json_mode": true,
+      "free": true,
+      "note": "免费；中文更自然，但10条实测仅4/10成功，频繁429(1305 访问量过大)，不适合做默认"
+    },
+    "modelscope-qwen3-8b": {
+      "label": "魔搭 API-Inference Qwen3-8B",
+      "endpoint": "https://api-inference.modelscope.cn/v1/chat/completions",
+      "model": "Qwen/Qwen3-8B",
+      "api_key_env": "MODELSCOPE_API_KEY",
+      "json_mode": false,
+      "free": true,
+      "note": "免费额度；环境缺 MODELSCOPE_API_KEY，未实测"
+    },
+    "siliconflow-qwen3-8b": {
+      "label": "硅基流动 Qwen3-8B(免费档)",
+      "endpoint": "https://api.siliconflow.cn/v1/chat/completions",
+      "model": "Qwen/Qwen3-8B",
+      "api_key_env": "SILICONFLOW_API_KEY",
+      "json_mode": false,
+      "free": true,
+      "note": "免费档；环境缺 SILICONFLOW_API_KEY，未实测"
+    },
+    "dashscope-qwen-flash": {
+      "label": "通义 qwen-flash",
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "model": "qwen-flash",
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "json_mode": false,
+      "free": true,
+      "note": "有免费额度；环境缺 DASHSCOPE_API_KEY，未实测"
+    }
+  }
+}

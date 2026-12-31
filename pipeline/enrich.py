@@ -131,6 +131,8 @@ def chat(provider, user, max_tokens=700):
     }
     if provider.get("json_mode"):
         payload["response_format"] = {"type": "json_object"}
+    if provider.get("thinking") is not None:
+        payload["thinking"] = provider["thinking"]
     req = urllib.request.Request(provider["endpoint"], data=json.dumps(payload).encode("utf-8"), headers={
         "Content-Type": "application/json",
         "Authorization": f"Bearer {provider['api_key']}",

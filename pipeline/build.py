@@ -9,11 +9,21 @@ DATA = ROOT / "data"
 SITE = ROOT / "site"
 
 SOURCE_LABEL = {"github": "GitHub", "bilibili": "B站", "qbitai": "量子位", "modelscope": "魔搭创空间"}
-WORK_ORDER = ["视频", "游戏", "艺术", "实验"]
-TOOL_ORDER = ["工具", "程序"]
-SLUG = {"视频": "video", "游戏": "game", "艺术": "art", "实验": "experiment",
-        "工具": "tool", "程序": "program", "奇闻": "weird", "平台": "platform"}
-ICON_ALIAS = {"music": "art", "content": "tool", "dev": "program", "productivity": "tool"}
+WORK_ORDER = ["视频", "游戏", "图像艺术", "艺术", "音乐", "实验"]
+TOOL_ORDER = ["内容创作工具", "开发工具", "生产力工具", "工具", "程序"]
+SLUG = {"视频": "video", "游戏": "game", "图像艺术": "imageart", "艺术": "art", "音乐": "music",
+        "实验": "experiment", "内容创作工具": "content", "开发工具": "dev", "生产力工具": "productivity",
+        "工具": "tool", "程序": "program", "其他": "other"}
+ICON_ALIAS = {"music": "art", "imageart": "art", "content": "tool", "dev": "program", "productivity": "tool"}
+
+
+def slug_of(cat):
+    return SLUG.get(cat, "other")
+
+
+def ordered_cats(present, order):
+    """按偏好顺序排列实际出现的分类，未知分类补在末尾，避免筛选栏漏项。"""
+    return [c for c in order if c in present] + sorted(c for c in present if c not in order)
 
 ICONS = {
     "game": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="10" rx="4"/><path d="M7 10v4M5 12h4"/><circle cx="15.5" cy="11" r=".8"/><circle cx="18" cy="13.5" r=".8"/></svg>',
@@ -57,6 +67,7 @@ header{padding:24px 0 4px}
 .fb-game{background:linear-gradient(135deg,#7c5cff,#ff5ca8)}
 .fb-video{background:linear-gradient(135deg,#2563eb,#22d3ee)}
 .fb-art{background:linear-gradient(135deg,#f59e0b,#f43f5e)}
+.fb-imageart{background:linear-gradient(135deg,#f472b6,#8b5cf6)}
 .fb-music{background:linear-gradient(135deg,#10b981,#0ea5e9)}
 .fb-experiment{background:linear-gradient(135deg,#84cc16,#f59e0b)}
 .fb-content{background:linear-gradient(135deg,#6366f1,#8b5cf6)}
@@ -150,7 +161,7 @@ def safe_id(item, used):
 
 
 def cover_block(item):
-    slug = SLUG.get(item["llm"].get("category"), "other")
+    slug = slug_of(item["llm"].get("category"))
     islug = ICON_ALIAS.get(slug, slug)
     fb = f'<div class="coverfb fb-{slug}">{ICONS.get(islug, ICONS["other"])}<span>{esc(item["llm"].get("category"))}</span></div>'
     if item.get("cover"):
@@ -166,7 +177,7 @@ def access_tag(l):
 
 def card_html(it, sid):
     l = it["llm"]
-    slug = SLUG.get(l.get("category"), "other")
+    slug = slug_of(l.get("category"))
     tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in (l.get("tags") or [])[:3])
     return f"""<a class="card c-{slug}" href="details.html#{sid}">
 {cover_block(it)}
@@ -244,11 +255,11 @@ def main():
     # 首页：视频独立区块（不与其他作品抢排序）+ 可玩/可互动区块
     videos = [i for i in works if i["llm"].get("category") == "视频"]
     playable_works = [i for i in works if i["llm"].get("category") != "视频"]
-    wcats = [c for c in WORK_ORDER if any(i["llm"].get("category") == c for i in works)]
+    wcats = ordered_cats({i["llm"].get("category") or "其他" for i in works}, WORK_ORDER)
     wradios = [{"name": "wf", "id": "wf-all", "checked": True}] + [
-        {"name": "wf", "id": f"wf-{SLUG[c]}"} for c in wcats]
+        {"name": "wf", "id": f"wf-{slug_of(c)}"} for c in wcats]
     wfilters = f'<label class="chip" for="wf-all">全部 {len(works)}</label>' + "".join(
-        f'<label class="chip" for="wf-{SLUG[c]}">{esc(c)} {sum(1 for i in works if i["llm"].get("category") == c)}</label>'
+        f'<label class="chip" for="wf-{slug_of(c)}">{esc(c)} {sum(1 for i in works if (i["llm"].get("category") or "其他") == c)}</label>'
         for c in wcats)
     vcards = "\n".join(card_html(i, sid_of[i["id"]]) for i in videos)
     pcards = "\n".join(card_html(i, sid_of[i["id"]]) for i in playable_works)
@@ -268,11 +279,11 @@ def main():
 </div></section>""")
 
     # 工具库：二级入口（工具 = 网页在线可用，程序 = 源码/本地运行）
-    tcats = [c for c in TOOL_ORDER if any(i["llm"].get("category") == c for i in tools)]
+    tcats = ordered_cats({i["llm"].get("category") or "其他" for i in tools}, TOOL_ORDER)
     tradios = [{"name": "tf", "id": "tf-all", "checked": True}] + [
-        {"name": "tf", "id": f"tf-{SLUG[c]}"} for c in tcats]
+        {"name": "tf", "id": f"tf-{slug_of(c)}"} for c in tcats]
     tfilters = f'<label class="chip" for="tf-all">全部 {len(tools)}</label>' + "".join(
-        f'<label class="chip" for="tf-{SLUG[c]}">{esc(c)} {sum(1 for i in tools if i["llm"].get("category") == c)}</label>'
+        f'<label class="chip" for="tf-{slug_of(c)}">{esc(c)} {sum(1 for i in tools if (i["llm"].get("category") or "其他") == c)}</label>'
         for c in tcats)
     tools_html = list_page(
         "AI 奇趣 · 工具与程序",
@@ -292,8 +303,8 @@ def main():
 <footer>AI 奇趣 · 静态站点</footer>
 </div></body></html>"""
 
-    css = CSS + "\n" + filter_css("wf", ["video", "game", "art", "experiment"]) + "\n" + \
-        filter_css("tf", ["tool", "program"]) + "\n"
+    css = CSS + "\n" + filter_css("wf", [slug_of(c) for c in wcats]) + "\n" + \
+        filter_css("tf", [slug_of(c) for c in tcats]) + "\n"
 
     if SITE.exists():
         shutil.rmtree(SITE)

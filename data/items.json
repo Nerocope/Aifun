@@ -9,7 +9,7 @@
   "summary": "A 2,000-year-old history book turned into a knowledge base: 14,000 entities, 3,198 historical events, syntax highlighting for classical Chinese, built by AI agents.",
   "cover": "",
   "stats": {
-   "stars": 4000,
+   "stars": 4001,
    "forks": 642,
    "lang": "HTML"
   },
@@ -23,8 +23,8 @@
    ]
   },
   "id": "github:baojie/shiji-kb",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -61,16 +61,16 @@
   "summary": "Photoreal Blender scenes from a one-paragraph brief, built by AI agents: image→3D props on fal, scripted layout, lighting, camera and grade.",
   "cover": "",
   "stats": {
-   "stars": 565,
-   "forks": 54,
+   "stars": 570,
+   "forks": 55,
    "lang": "Python"
   },
   "extra": {
    "topics": []
   },
   "id": "github:apekshik/anyscene",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -115,8 +115,8 @@
    "topics": []
   },
   "id": "github:devill/refakts",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -161,8 +161,8 @@
    "topics": []
   },
   "id": "github:aiequity/ai_equity_systems",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -210,8 +210,8 @@
    ]
   },
   "id": "github:virtuehearts/ceti-node",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [
@@ -243,8 +243,8 @@
    "topics": []
   },
   "id": "github:Amir-BK/FangEngine",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -296,8 +296,8 @@
    ]
   },
   "id": "github:justrach/zag",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -351,8 +351,8 @@
    ]
   },
   "id": "github:krokodillus/cryogram",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -396,8 +396,8 @@
    "topics": []
   },
   "id": "github:JLarky/laravel-ts",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -451,8 +451,8 @@
    ]
   },
   "id": "github:DeveloperSarim/FlowForge",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -492,7 +492,7 @@
   },
   "id": "github:shanraisshan/claude-code-best-practice",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -532,7 +532,7 @@
   },
   "id": "github:liyupi/ai-guide",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -572,7 +572,7 @@
   },
   "id": "github:datawhalechina/easy-vibe",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -603,7 +603,7 @@
   },
   "id": "github:coleam00/context-engineering-intro",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -643,7 +643,7 @@
   },
   "id": "github:lnkiai/m3e-canvas",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -694,7 +694,7 @@
   },
   "id": "github:zai-org/GLM-5",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -733,7 +733,7 @@
   },
   "id": "github:datawhalechina/vibe-vibe",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -764,7 +764,7 @@
   },
   "id": "github:zarazhangrui/codebase-to-course",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -802,7 +802,7 @@
   },
   "id": "github:tiann/hapi",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -840,7 +840,7 @@
   },
   "id": "github:cloudflare/vibesdk",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -871,7 +871,7 @@
   },
   "id": "github:Vincentwei1021/mg-styles-15",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -917,7 +917,7 @@
   },
   "id": "github:Leonxlnx/escapement",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -972,7 +972,7 @@
   },
   "id": "github:matthewthedude/rallybench",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1018,7 +1018,7 @@
   },
   "id": "github:ledbetterljoshua/functional-emotions-video",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1064,7 +1064,7 @@
   },
   "id": "github:basharmokdad/papercut",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1110,7 +1110,7 @@
   },
   "id": "github:mariovirgili/WonderSwanColor-AI_Translation",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1165,7 +1165,7 @@
   },
   "id": "github:AmirSbss/spotlight",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1220,7 +1220,7 @@
   },
   "id": "github:jamesbaughnd/twitch-clip-miner",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -1259,7 +1259,7 @@
   },
   "id": "github:V1999B/tidepool",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1315,7 +1315,7 @@
   },
   "id": "github:murathany7/reel-studio",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1369,7 +1369,7 @@
   },
   "id": "github:op7418/guizang-game-skill",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1415,7 +1415,7 @@
   },
   "id": "github:zonghaoyuan/infiplot",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1460,7 +1460,7 @@
   },
   "id": "github:SpicyMarinara/rpg-companion-sillytavern",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1511,7 +1511,7 @@
   },
   "id": "github:gary149/h3-game-sprites",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1556,7 +1556,7 @@
   },
   "id": "github:ejones/llama-journey",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1608,7 +1608,7 @@
   },
   "id": "github:cosmoart/quiz-game",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1662,7 +1662,7 @@
   },
   "id": "github:PHUMWIWAT/3d-inflate",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1715,7 +1715,7 @@
   },
   "id": "github:Void8Bit/Pixel-Perfect-AI-Art-Converter",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1764,7 +1764,7 @@
   },
   "id": "github:Nicozwy/AIGTD-Survey",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -1803,7 +1803,7 @@
   },
   "id": "github:nedlir/telegram-randomizer",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -1842,7 +1842,7 @@
   },
   "id": "github:e2b-dev/fragments",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1892,7 +1892,7 @@
   },
   "id": "github:Hugo-Dz/spritefusion-pixel-snapper",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -1946,7 +1946,7 @@
   },
   "id": "github:emrealtindag/ai-path",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -1976,7 +1976,7 @@
   },
   "id": "github:veloplanner/map-matrix",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2030,7 +2030,7 @@
   },
   "id": "github:David-Lor/ThisPersonDoesNotExistAPI",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2079,7 +2079,7 @@
   },
   "id": "github:Zafirmk/BytePods",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2124,7 +2124,7 @@
   },
   "id": "github:easyeda/using-easyeda-cli-to-design-pcb-with-ai",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2169,7 +2169,7 @@
   },
   "id": "github:rayst-inc/gradients",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2217,7 +2217,7 @@
   },
   "id": "github:BenchCouncil/AIGCBench",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2258,7 +2258,7 @@
   },
   "id": "github:JayJayBinks/infinite-tales-rpg",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2308,7 +2308,7 @@
   },
   "id": "github:Shubhamsaboo/awesome-llm-apps",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2347,7 +2347,7 @@
   },
   "id": "github:dwgx/WindsurfAPI",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2377,7 +2377,7 @@
   },
   "id": "github:Niraj-Lunavat/Artificial-Intelligence",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2416,7 +2416,7 @@
   },
   "id": "github:agentgg-dev/agentgg",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2455,7 +2455,7 @@
   },
   "id": "github:darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2494,7 +2494,7 @@
   },
   "id": "github:AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2533,7 +2533,7 @@
   },
   "id": "github:agamm/awesome-ai-sre",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2563,7 +2563,7 @@
   },
   "id": "github:WackyGem/Fleur",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2617,7 +2617,7 @@
   },
   "id": "github:DefamationStation/Retrochat-v2",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2662,7 +2662,7 @@
   },
   "id": "github:hang-in/tunaFlow",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2709,7 +2709,7 @@
   },
   "id": "bilibili:BV1JzmfzqEFm",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2741,7 +2741,7 @@
   },
   "id": "bilibili:BV1iQ2CzJEK2",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2788,7 +2788,7 @@
   },
   "id": "bilibili:BV17H26zVEbp",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -2820,7 +2820,7 @@
   },
   "id": "bilibili:BV1nj26z2Exj",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2868,7 +2868,7 @@
   },
   "id": "bilibili:BV1i12rz1Ews",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2916,7 +2916,7 @@
   },
   "id": "bilibili:BV1L921zoEr7",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -2964,7 +2964,7 @@
   },
   "id": "bilibili:BV1rfUCzaELv",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3011,7 +3011,7 @@
   },
   "id": "bilibili:BV1KwkszTE2H",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3058,7 +3058,7 @@
   },
   "id": "bilibili:BV1FYU7zsEVT",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3105,7 +3105,7 @@
   },
   "id": "bilibili:BV1o3xs6wEWU",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3152,7 +3152,7 @@
   },
   "id": "bilibili:BV1g2UfzdETc",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3199,7 +3199,7 @@
   },
   "id": "bilibili:BV1dGUAzrEeL",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3245,7 +3245,7 @@
   },
   "id": "bilibili:BV1yVUVzDEoi",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3277,7 +3277,7 @@
   },
   "id": "bilibili:BV1wNL9zCEfy",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3309,7 +3309,8 @@
   },
   "id": "bilibili:BV1Kt1ZzuEdF",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
+  "cover": "http://i1.hdslb.com/bfs/archive/4c02042276eb1462f7f54f777cfe98962f4ddac2.jpg",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3334,8 +3335,7 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review",
-  "cover": "http://i1.hdslb.com/bfs/archive/4c02042276eb1462f7f54f777cfe98962f4ddac2.jpg"
+  "status": "pending_review"
  },
  {
   "source": "bilibili",
@@ -3357,7 +3357,7 @@
   },
   "id": "bilibili:BV1ookCz3Eeg",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3405,7 +3405,7 @@
   },
   "id": "bilibili:BV197411V7bR",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3437,7 +3437,7 @@
   },
   "id": "bilibili:BV1oMSTz9EUo",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3469,7 +3469,7 @@
   },
   "id": "bilibili:BV1vF1Mz5EEz",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3501,7 +3501,7 @@
   },
   "id": "bilibili:BV14oUPzhEsm",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3533,7 +3533,7 @@
   },
   "id": "bilibili:BV1AHDuBoE2S",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3565,7 +3565,7 @@
   },
   "id": "bilibili:BV1TayVYvEmQ",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3597,7 +3597,7 @@
   },
   "id": "bilibili:BV1Yhb66LEaF",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3629,7 +3629,7 @@
   },
   "id": "bilibili:BV1ecSYzsEem",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3661,7 +3661,7 @@
   },
   "id": "bilibili:BV17E2Kz7E8C",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3693,7 +3693,7 @@
   },
   "id": "bilibili:BV1Dw2yzkEW2",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3725,7 +3725,7 @@
   },
   "id": "bilibili:BV1Dn2CzrERr",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3757,7 +3757,7 @@
   },
   "id": "bilibili:BV1ai2kzrEYe",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3805,7 +3805,7 @@
   },
   "id": "bilibili:BV1gz2kzzEHb",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3837,7 +3837,7 @@
   },
   "id": "bilibili:BV1ei2yzJEPQ",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -3882,8 +3882,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520243.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3914,8 +3914,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520127.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3944,8 +3944,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520116.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -3974,8 +3974,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520106.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4004,8 +4004,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520099.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4034,8 +4034,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520088.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4064,8 +4064,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520085.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4094,8 +4094,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520070.html",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4124,7 +4124,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520049.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4155,7 +4155,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520043.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4190,7 +4190,7 @@
   },
   "id": "modelscope:Paradise999/minimax-h3-context-ir",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4238,7 +4238,7 @@
   },
   "id": "modelscope:gongjy/MiniMind",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4286,7 +4286,7 @@
   },
   "id": "modelscope:s1322672086/GPT-SoVITS-V2",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4323,7 +4323,7 @@
   },
   "id": "modelscope:FunAudioLLM/Fun-ASR-Nano",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4371,7 +4371,7 @@
   },
   "id": "modelscope:HuanJue/Krea-2-Turbo",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4414,7 +4414,7 @@
   },
   "id": "modelscope:youyoujun/cosyvoice-chat",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4461,7 +4461,7 @@
   },
   "id": "modelscope:lf3000y/krea-studio",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4512,7 +4512,7 @@
   },
   "id": "modelscope:GYuannn/one-sentence-film",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4558,7 +4558,7 @@
   },
   "id": "modelscope:BadToBest/BadToBest",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4604,7 +4604,7 @@
   },
   "id": "modelscope:JerryWuModelScope/hunyuan3d-server",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4636,7 +4636,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_dc9248a8-5508-4dc7-b70e-55513aa344dc.png",
   "stats": {
    "stars": 107,
-   "visits": 19899
+   "visits": 19903
   },
   "extra": {
    "tags": [],
@@ -4645,8 +4645,8 @@
    "creative_pick": true
   },
   "id": "modelscope:wwwzhouhui/AI-video-Replicate",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4699,7 +4699,7 @@
   },
   "id": "modelscope:henjicc/ChatTTS",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4756,7 +4756,7 @@
   },
   "id": "modelscope:Q1131Q/Ziyu-AIGC-Visual-Prompt-Workspace",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4798,7 +4798,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_1a0ad944-0ef3-4e3c-b328-fa90afb563a9.jpg",
   "stats": {
    "stars": 1532,
-   "visits": 1399862
+   "visits": 1400014
   },
   "extra": {
    "tags": [
@@ -4810,8 +4810,8 @@
    "creative_pick": true
   },
   "id": "modelscope:WordArt/WordArt",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4859,7 +4859,7 @@
   },
   "id": "modelscope:iic/studio_anytext",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4904,7 +4904,7 @@
   },
   "id": "modelscope:gswyhq/GLM-ASR-Nano-2512",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -4951,7 +4951,7 @@
   },
   "id": "modelscope:lf3000y/fasth3-studio",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5001,7 +5001,7 @@
   },
   "id": "modelscope:amphion/maskgct",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5048,7 +5048,7 @@
   },
   "id": "modelscope:j2655240019/Character-Continuity",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5094,7 +5094,7 @@
   },
   "id": "modelscope:MrpotatoooL/amd-gpu-192g-100h-record",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5128,7 +5128,7 @@
   },
   "id": "modelscope:zhanghui0112/cosyvoice-tts",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5172,7 +5172,7 @@
   },
   "id": "modelscope:Genius-Society/phoebe_chubby",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5206,7 +5206,7 @@
   },
   "id": "modelscope:gswyhq/LongCat-Video",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5255,7 +5255,7 @@
   },
   "id": "modelscope:xmy20121210/ai-3d-generator",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5304,7 +5304,7 @@
   },
   "id": "modelscope:xiaobaibai030/Anima-Image",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5347,7 +5347,7 @@
   },
   "id": "modelscope:skippp0/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5397,7 +5397,7 @@
   },
   "id": "modelscope:Plutos/ComfyUI-OpenVINO",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5441,7 +5441,7 @@
   },
   "id": "modelscope:Hardwell/hardwell_face_fusion_light_release",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5490,7 +5490,7 @@
   },
   "id": "modelscope:jonathanfu/MiniMaxH3VideoPromptStudio-TutuAI",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5538,7 +5538,7 @@
   },
   "id": "modelscope:ttwwwaa/ChatTTS_Speaker",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5588,7 +5588,7 @@
   },
   "id": "bilibili:BV1vF411W7rD",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5622,7 +5622,7 @@
   },
   "id": "bilibili:BV12L411c7YB",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5656,7 +5656,7 @@
   },
   "id": "bilibili:BV1zG4y1G7mB",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5690,7 +5690,7 @@
   },
   "id": "bilibili:BV1Q14y1V71G",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5725,7 +5725,7 @@
   },
   "id": "bilibili:BV1bACZzBEaQ",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5775,7 +5775,7 @@
   },
   "id": "bilibili:BV1QFCxznE1b",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -5824,7 +5824,7 @@
   },
   "id": "bilibili:BV1j8mDzrEJJ",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5858,7 +5858,7 @@
   },
   "id": "bilibili:BV1LhUpzcEgB",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5892,7 +5892,7 @@
   },
   "id": "bilibili:BV1Q34y1F7FN",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5926,7 +5926,7 @@
   },
   "id": "bilibili:BV1KPmZzkE5a",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5960,7 +5960,7 @@
   },
   "id": "bilibili:BV1j32FzZEW4",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -5994,7 +5994,7 @@
   },
   "id": "bilibili:BV13gU7zgELc",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -6029,7 +6029,7 @@
   },
   "id": "bilibili:BV1oJCkzrEqi",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6078,7 +6078,7 @@
   },
   "id": "bilibili:BV12Rk9zWEYE",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -6112,7 +6112,7 @@
   },
   "id": "bilibili:BV1n11tzLEj6",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6161,7 +6161,7 @@
   },
   "id": "bilibili:BV1XCUBzTEvm",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6207,7 +6207,7 @@
   },
   "id": "bilibili:BV1yJCDzCESr",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -6241,7 +6241,7 @@
   },
   "id": "bilibili:BV19JSFzAEDy",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6290,7 +6290,7 @@
   },
   "id": "bilibili:BV1tcUazkE2x",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6335,7 +6335,7 @@
   },
   "id": "bilibili:BV1HhSxzQEyE",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -6369,7 +6369,7 @@
   },
   "id": "bilibili:BV18xU5zaEy9",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -6403,7 +6403,7 @@
   },
   "id": "bilibili:BV1ya2CzAEUW",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -6437,7 +6437,7 @@
   },
   "id": "modelscope:Artiprocher/Qwen-Image-2.1-Turbo",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6481,7 +6481,7 @@
   },
   "id": "modelscope:wanghengli1995/CosyVoice2-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6524,7 +6524,7 @@
   },
   "id": "modelscope:Qwen/Qwen3-TTS-Voice-Design",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6572,7 +6572,7 @@
   },
   "id": "modelscope:jimoyapi/CosyVoice2-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6615,7 +6615,7 @@
   },
   "id": "modelscope:iic/ClearerVoice-Studio",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6667,7 +6667,7 @@
   },
   "id": "modelscope:AI-ModelScope/deepseek-playground",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6702,7 +6702,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_3840ef39-89f6-4919-a030-6dd9101c4f81.png",
   "stats": {
    "stars": 70,
-   "visits": 33416
+   "visits": 33426
   },
   "extra": {
    "tags": [
@@ -6714,8 +6714,8 @@
    "creative_pick": true
   },
   "id": "modelscope:iic/InspireMusic",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6771,7 +6771,7 @@
   },
   "id": "modelscope:Jinngood/omnivoice-voice-clone1123V2",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6827,7 +6827,7 @@
   },
   "id": "modelscope:Jinngood/omnivoice-voice-clone1123",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6875,7 +6875,7 @@
   },
   "id": "modelscope:jay7451/Fun-CosyVoice3-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6910,7 +6910,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_8bc4a453-f7c9-40d9-be07-33c5a3936cae.png",
   "stats": {
    "stars": 21,
-   "visits": 13467
+   "visits": 13472
   },
   "extra": {
    "tags": [
@@ -6927,8 +6927,8 @@
    "creative_pick": true
   },
   "id": "modelscope:aiboycoder/fix_photo",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6967,7 +6967,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_14894c3b-d703-44f2-89f3-2b5d74211dfd.jpg",
   "stats": {
    "stars": 7,
-   "visits": 541
+   "visits": 546
   },
   "extra": {
    "tags": [
@@ -6985,8 +6985,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Connor4AI/Dreamorph",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7030,7 +7030,7 @@
   },
   "id": "modelscope:Devilworld/MiniMax-H3-NF4",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7066,7 +7066,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/B5_icon3_middle.jpg",
   "stats": {
    "stars": 13,
-   "visits": 2395
+   "visits": 2401
   },
   "extra": {
    "tags": [],
@@ -7075,8 +7075,8 @@
    "creative_pick": true
   },
   "id": "modelscope:gswyhq/MiniMax-Music3",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7119,7 +7119,7 @@
   },
   "id": "modelscope:Ghoulclaw/Fun-CosyVoice3-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7164,7 +7164,7 @@
   },
   "id": "modelscope:ad121212/CosyVoice2-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7216,7 +7216,7 @@
   },
   "id": "modelscope:Q1131Q/3D-Camera-Movement-Simulator",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7261,7 +7261,7 @@
   },
   "id": "bilibili:BV1u2421c7nG",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -7301,7 +7301,7 @@
   },
   "id": "modelscope:ACCC1380/Anima_V1",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7350,7 +7350,7 @@
   },
   "id": "modelscope:Qwen/Qwen3-TTS-Demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7403,7 +7403,7 @@
   },
   "id": "modelscope:huawei-bayerlab/windowseat-reflection-removal",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7451,7 +7451,7 @@
   },
   "id": "modelscope:AI-ModelScope/SANA1.5_1.6B_1024px_diffusers-demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7500,7 +7500,7 @@
   },
   "id": "modelscope:wwwzlzw/amd-rocm-comfyui-lab",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7554,7 +7554,7 @@
   },
   "id": "modelscope:michaelgmh/ai-video-agent",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7602,7 +7602,7 @@
   },
   "id": "modelscope:YEYIstart/gpt-sovits-tts",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7646,7 +7646,7 @@
   },
   "id": "modelscope:DreamStarPaint/IndexTTS-2.5",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7698,7 +7698,7 @@
   },
   "id": "modelscope:AI-ModelScope/Nucleus-Image-demo-3",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7748,7 +7748,7 @@
   },
   "id": "modelscope:cuijiale66666/cosyvoice3-tts",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7781,7 +7781,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_9ae02aad-371e-493e-bade-7c2ad7006d6b.png",
   "stats": {
    "stars": 149,
-   "visits": 16035
+   "visits": 16044
   },
   "extra": {
    "tags": [],
@@ -7790,8 +7790,8 @@
    "creative_pick": true
   },
   "id": "modelscope:gswyhq/HeartMuLa",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7825,7 +7825,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_545b6c42-4f15-4b09-a699-e7da92953faa.png",
   "stats": {
    "stars": 132,
-   "visits": 8609
+   "visits": 8637
   },
   "extra": {
    "tags": [],
@@ -7834,8 +7834,8 @@
    "creative_pick": true
   },
   "id": "modelscope:AgentScope/PiccoloPlayground",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7891,7 +7891,7 @@
   },
   "id": "modelscope:wumingyong0/Automated_video_generation",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7942,7 +7942,7 @@
   },
   "id": "modelscope:maoyou10/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7993,7 +7993,7 @@
   },
   "id": "modelscope:lispking/text-to-video",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8042,7 +8042,7 @@
   },
   "id": "modelscope:ByteDance/Hyper-FLUX-8Steps-LoRA",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8088,7 +8088,7 @@
   },
   "id": "modelscope:AI-ModelScope/privacy-filter",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8128,7 +8128,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_205b2fa6-e142-4995-84c2-2c7dde22aae3.png",
   "stats": {
    "stars": 8,
-   "visits": 1455
+   "visits": 1470
   },
   "extra": {
    "tags": [],
@@ -8137,8 +8137,8 @@
    "creative_pick": true
   },
   "id": "modelscope:AI-ModelScope/LongCat-Video-Avatar-1.6",
-  "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8184,7 +8184,7 @@
   },
   "id": "modelscope:MCG-NJU/VideoJev-Demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8232,7 +8232,7 @@
   },
   "id": "modelscope:langshining/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8277,7 +8277,7 @@
   },
   "id": "modelscope:Iresina/ClearerVoice-Studio",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8324,7 +8324,7 @@
   },
   "id": "modelscope:VAST-AI-Research/TripoSplat-Demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8381,7 +8381,7 @@
   },
   "id": "modelscope:hzp2000itb/suxin-light-demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8426,7 +8426,7 @@
   },
   "id": "modelscope:AI-ModelScope/SeFi-Image-5B-Base-demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8477,7 +8477,7 @@
   },
   "id": "modelscope:geyide/AutoMovieAgent-SelfFeedback",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8527,7 +8527,7 @@
   },
   "id": "modelscope:Wan-AI/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8579,7 +8579,7 @@
   },
   "id": "modelscope:Major-TOM/EarthEmbeddingExplorer",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8627,7 +8627,7 @@
   },
   "id": "bilibili:BV1C4UQzxEAT",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8679,7 +8679,7 @@
   },
   "id": "github:blader/humanizer",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -8726,7 +8726,7 @@
   },
   "id": "github:daytonaio/daytona",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -8772,7 +8772,7 @@
   },
   "id": "github:JuneYaooo/rea-video",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -8819,7 +8819,7 @@
   },
   "id": "github:miqdadbadjuber/anti-slop",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8875,7 +8875,7 @@
   },
   "id": "github:jamez-bondos/awesome-gpt4o-images",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8931,7 +8931,7 @@
   },
   "id": "github:nraiden/cofounder",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8987,7 +8987,7 @@
   },
   "id": "github:goodrain/rainbond",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -9027,7 +9027,7 @@
   },
   "id": "github:laylavish/uBlockOrigin-HUGE-AI-Blocklist",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9083,7 +9083,7 @@
   },
   "id": "github:erkamyaman/unslop-anything",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9138,7 +9138,7 @@
   },
   "id": "github:HugoBlox/hugo-theme-academic-cv",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -9180,7 +9180,7 @@
   },
   "id": "modelscope:Q802323/smarthr-ai-demo",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -9206,7 +9206,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/B1_icon4_middle.jpg",
   "stats": {
    "stars": 1,
-   "visits": 440
+   "visits": 443
   },
   "extra": {
    "tags": [],
@@ -9215,8 +9215,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Hydrenry/nankai-shansong",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -9242,7 +9242,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_2745fd55-60ad-4359-bc9a-6cc843585040.png",
   "stats": {
    "stars": 425,
-   "visits": 87817
+   "visits": 87832
   },
   "extra": {
    "tags": [],
@@ -9251,8 +9251,8 @@
    "creative_pick": true
   },
   "id": "modelscope:vigen/cv_dreamoving_cosplay",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9286,7 +9286,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_d5a9ab46-57de-453e-a651-5b333b17d21f.png",
   "stats": {
    "stars": 47,
-   "visits": 3422
+   "visits": 3426
   },
   "extra": {
    "tags": [
@@ -9301,8 +9301,8 @@
    "creative_pick": true
   },
   "id": "modelscope:icebergyang/AnimeGen_T2V",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9352,7 +9352,7 @@
   },
   "id": "modelscope:mm1102/music_web",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -9379,7 +9379,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_7ba806d5-09ac-4229-a8f0-1595daf0d883.png",
   "stats": {
    "stars": 20,
-   "visits": 16750
+   "visits": 16758
   },
   "extra": {
    "tags": [
@@ -9395,8 +9395,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Cyberparticle/Rareworld",
-  "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9436,7 +9436,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_b2037c46-ad0a-4ea6-90d0-a6e8dd12070d.png",
   "stats": {
    "stars": 3,
-   "visits": 897
+   "visits": 913
   },
   "extra": {
    "tags": [
@@ -9448,8 +9448,8 @@
    "creative_pick": true
   },
   "id": "modelscope:YEYIstart/shouye-nightwatch-upload",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9487,7 +9487,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_5881a902-9208-4c43-9c40-b4f649b2ebba.png",
   "stats": {
    "stars": 125,
-   "visits": 10903
+   "visits": 10908
   },
   "extra": {
    "tags": [],
@@ -9496,8 +9496,8 @@
    "creative_pick": true
   },
   "id": "modelscope:amap_cvlab/abot-world-0",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9534,7 +9534,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_df1d4fe6-09e8-4a90-ac60-e903aed4ad1a.png",
   "stats": {
    "stars": 81,
-   "visits": 37836
+   "visits": 37845
   },
   "extra": {
    "tags": [],
@@ -9543,8 +9543,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Genius-Society/hoyoMusic",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9596,7 +9596,7 @@
   },
   "id": "modelscope:MiniMax/minimax-music3",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9639,7 +9639,7 @@
   },
   "id": "modelscope:walkinglab/hands-on-modern-rl-experiment01-cartpole",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9687,7 +9687,7 @@
   },
   "id": "modelscope:AI-ModelScope/tessera-pixel-studio",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9736,7 +9736,7 @@
   },
   "id": "modelscope:icebergyang/lingbot-world",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9781,7 +9781,7 @@
   },
   "id": "modelscope:FlowerCry/RVCv2demo",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9822,7 +9822,7 @@
   },
   "id": "modelscope:FunAudioLLM/Fun-CosyVoice3-0.5B",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9860,7 +9860,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/A5_icon3_middle.jpg",
   "stats": {
    "stars": 12,
-   "visits": 8105
+   "visits": 8114
   },
   "extra": {
    "tags": [
@@ -9875,8 +9875,8 @@
    "creative_pick": true
   },
   "id": "modelscope:antsipan/ming-uniaudio-demo",
-  "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9922,7 +9922,7 @@
   },
   "id": "modelscope:fangmin/qwen3-vl-8b-demo",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9970,7 +9970,7 @@
   },
   "id": "modelscope:stepfun-ai/step3-vl-10b",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10013,7 +10013,7 @@
   },
   "id": "modelscope:AI-ModelScope/LightOnOCR-3-Demo",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10056,7 +10056,7 @@
   },
   "id": "modelscope:PAI/EasyAnimate",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10111,8 +10111,8 @@
    ]
   },
   "id": "github:specmatic/specmatic",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10166,8 +10166,8 @@
    ]
   },
   "id": "github:bigmak94/GalaxyQuest",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10212,8 +10212,8 @@
    "topics": []
   },
   "id": "github:xiaotianfotos/presentations_by_ai",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10258,8 +10258,8 @@
    "topics": []
   },
   "id": "github:terryds/awesomeslop",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10313,8 +10313,8 @@
    ]
   },
   "id": "github:me2resh/agent-decision-record",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -10351,8 +10351,8 @@
    "topics": []
   },
   "id": "github:chr0m1ng/syncextpack",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [
@@ -10401,8 +10401,8 @@
    ]
   },
   "id": "github:derive-to/derive",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10457,8 +10457,8 @@
    ]
   },
   "id": "github:skiesfr/universal-username-checker",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -10493,8 +10493,8 @@
    "topics": []
   },
   "id": "github:evangrubbs/ai-reaper-plugins",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -10521,7 +10521,7 @@
   "summary": "AI skill to design EdrawMax diagrams and auditing it using LLM agents. Note: The skill requires PAID EdrawMax to be installed. The skill is independent from Wondershare AI skills and self-made by AI skill creator based on strict tested rules.",
   "cover": "",
   "stats": {
-   "stars": 20,
+   "stars": 21,
    "forks": 1,
    "lang": "Python"
   },
@@ -10538,8 +10538,8 @@
    ]
   },
   "id": "github:Swift2025/edrawmax-diagrams-skill",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10588,7 +10588,7 @@
   },
   "id": "modelscope:vigen/DreaMoving_Phantom",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10626,7 +10626,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/D1_icon4_middle.jpg",
   "stats": {
    "stars": 0,
-   "visits": 1084
+   "visits": 1098
   },
   "extra": {
    "tags": [],
@@ -10635,8 +10635,8 @@
    "creative_pick": true
   },
   "id": "modelscope:gmm2009/mother-identification-survey",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10689,7 +10689,7 @@
   },
   "id": "modelscope:zuiqingfeng6/topic2song",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10727,7 +10727,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_f0bc169a-0902-4619-89d7-b4e556e2c0cd.png",
   "stats": {
    "stars": 0,
-   "visits": 494
+   "visits": 498
   },
   "extra": {
    "tags": [
@@ -10743,8 +10743,8 @@
    "creative_pick": true
   },
   "id": "modelscope:isabelasantos92/anime-layer-separator",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10783,7 +10783,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_1319907f-e315-45e3-a553-ef6fb938f887.png",
   "stats": {
    "stars": 79,
-   "visits": 9038
+   "visits": 9046
   },
   "extra": {
    "tags": [],
@@ -10792,8 +10792,8 @@
    "creative_pick": true
   },
   "id": "modelscope:hicicada/MusicBench",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10830,7 +10830,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_1addd289-1f17-4730-8c8b-25e6f4c7935d.png",
   "stats": {
    "stars": 1,
-   "visits": 134
+   "visits": 140
   },
   "extra": {
    "tags": [
@@ -10843,8 +10843,8 @@
    "creative_pick": true
   },
   "id": "modelscope:songge176/hybrid-cu-engine-demo",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10892,7 +10892,7 @@
   },
   "id": "modelscope:blackfacedhan/play_buddy_studio",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -10918,7 +10918,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/C1_icon3_middle.jpg",
   "stats": {
    "stars": 53,
-   "visits": 29773
+   "visits": 29796
   },
   "extra": {
    "tags": [],
@@ -10927,8 +10927,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Alibaba-DT/Logics-Parsing",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -10969,7 +10969,7 @@
   },
   "id": "modelscope:hankxie/lsai-world-sim",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11021,7 +11021,7 @@
   },
   "id": "modelscope:listimulate/ai-video-generator",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11073,7 +11073,7 @@
   },
   "id": "modelscope:mcchengquanx/text-to-video",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11121,7 +11121,7 @@
   },
   "id": "modelscope:icebergyang/Anima-2.9B",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11159,7 +11159,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_9c539b63-533b-494b-8497-d404ed424bdf.jpg",
   "stats": {
    "stars": 2,
-   "visits": 719
+   "visits": 727
   },
   "extra": {
    "tags": [],
@@ -11168,8 +11168,8 @@
    "creative_pick": true
   },
   "id": "modelscope:TujiaNLP/tujia-llm-demo",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2026-12-31 02:16:50",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11219,7 +11219,7 @@
   },
   "id": "modelscope:nv-community/LocateAnything",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11271,7 +11271,7 @@
   },
   "id": "modelscope:iic/multi-style_portrait_stylization",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11320,7 +11320,7 @@
   },
   "id": "bilibili:BV1BW4y1s7vW",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11359,7 +11359,7 @@
   },
   "id": "bilibili:BV11B4y1r7ba",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11400,7 +11400,7 @@
   },
   "id": "bilibili:BV1A3411D7YJ",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11440,7 +11440,7 @@
   },
   "id": "bilibili:BV1LT4y1b7qm",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11482,7 +11482,7 @@
   },
   "id": "bilibili:BV1Rb4y1P7RJ",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11525,7 +11525,7 @@
   },
   "id": "bilibili:BV11bgA6jEy7",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11567,7 +11567,7 @@
   },
   "id": "bilibili:BV1TRywzJEo4",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11613,7 +11613,7 @@
   },
   "id": "bilibili:BV17xiqBoEVL",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11654,7 +11654,7 @@
   },
   "id": "bilibili:BV1vw6mBZEtG",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11699,7 +11699,7 @@
   },
   "id": "bilibili:BV1DwU1zEEVE",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11748,7 +11748,7 @@
   },
   "id": "bilibili:BV1t5SczxEau",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11798,7 +11798,7 @@
   },
   "id": "bilibili:BV15Ts26HERu",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11846,7 +11846,7 @@
   },
   "id": "bilibili:BV1FLU8zsEkD",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11894,7 +11894,7 @@
   },
   "id": "bilibili:BV1DjGs6QED3",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11943,7 +11943,7 @@
   },
   "id": "bilibili:BV1sJGX6WEaJ",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11986,7 +11986,7 @@
   },
   "id": "bilibili:BV18SPKeBEmr",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12029,7 +12029,7 @@
   },
   "id": "bilibili:BV1cBFrzBEbb",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12076,7 +12076,7 @@
   },
   "id": "bilibili:BV1FcWg6dEpa",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12117,7 +12117,7 @@
   },
   "id": "bilibili:BV1bzsV6nEM6",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12158,7 +12158,7 @@
   },
   "id": "bilibili:BV1aNWm6UEeC",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12206,7 +12206,7 @@
   },
   "id": "bilibili:BV1aj411f7a6",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12249,7 +12249,7 @@
   },
   "id": "bilibili:BV19iLv6bEKh",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12298,7 +12298,7 @@
   },
   "id": "bilibili:BV1czgW6cEK2",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12342,7 +12342,7 @@
   },
   "id": "bilibili:BV1CF8K6aE3u",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12385,7 +12385,7 @@
   },
   "id": "bilibili:BV1HA8K68Exs",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12426,7 +12426,7 @@
   },
   "id": "bilibili:BV1yxr9B8EjY",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12475,7 +12475,7 @@
   },
   "id": "bilibili:BV1v5gz6aEbB",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12524,7 +12524,7 @@
   },
   "id": "bilibili:BV14m411f7iy",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12567,7 +12567,7 @@
   },
   "id": "bilibili:BV1om5az6E1C",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12608,7 +12608,7 @@
   },
   "id": "bilibili:BV1Qt7X61Enn",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12649,7 +12649,7 @@
   },
   "id": "bilibili:BV1stsZ6iESz",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12698,7 +12698,7 @@
   },
   "id": "bilibili:BV16Y4y137jT",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12741,7 +12741,7 @@
   },
   "id": "bilibili:BV14csm65EXF",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12789,7 +12789,7 @@
   },
   "id": "bilibili:BV1beM76pEBL",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12828,7 +12828,7 @@
   },
   "id": "bilibili:BV1RGxszrENT",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12869,7 +12869,7 @@
   },
   "id": "bilibili:BV1j3hd6wE1w",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12918,7 +12918,7 @@
   },
   "id": "bilibili:BV1iRtA6gEuc",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -12958,7 +12958,7 @@
   },
   "id": "bilibili:BV1PYYo6XEW9",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13006,7 +13006,7 @@
   },
   "id": "bilibili:BV1K1ut6UEEc",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13054,7 +13054,7 @@
   },
   "id": "bilibili:BV1WPsn6tEWM",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13096,7 +13096,7 @@
   },
   "id": "bilibili:BV1oSyJz1EiC",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13136,7 +13136,7 @@
   },
   "id": "bilibili:BV1uT4y1P7CX",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13181,7 +13181,7 @@
   },
   "id": "bilibili:BV1yf4y1R7mU",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13223,7 +13223,7 @@
   },
   "id": "bilibili:BV1HCqYBXEFx",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13263,7 +13263,7 @@
   },
   "id": "bilibili:BV1h1421k7WA",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13304,7 +13304,7 @@
   },
   "id": "bilibili:BV1RiSMzWE3a",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13354,7 +13354,7 @@
   },
   "id": "bilibili:BV1vvUVziEht",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13405,7 +13405,7 @@
   },
   "id": "bilibili:BV16p1fzhEea",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13453,7 +13453,7 @@
   },
   "id": "bilibili:BV1eg2Ez3Eea",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13500,7 +13500,7 @@
   },
   "id": "bilibili:BV11opYepEzE",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13549,7 +13549,7 @@
   },
   "id": "bilibili:BV1ZT4Ce3E62",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13595,7 +13595,7 @@
   },
   "id": "bilibili:BV1S4xSzME2u",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13638,7 +13638,7 @@
   },
   "id": "bilibili:BV1PvxizxEuL",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13680,7 +13680,7 @@
   },
   "id": "bilibili:BV1Pg4q6LEWZ",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13729,7 +13729,7 @@
   },
   "id": "bilibili:BV1dPXNBzE8A",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13778,7 +13778,7 @@
   },
   "id": "bilibili:BV19323BqEPf",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [
@@ -13820,7 +13820,7 @@
   },
   "id": "bilibili:BV1VRHr6AEZ6",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13869,7 +13869,7 @@
   },
   "id": "bilibili:BV1sUohBgEUU",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13915,7 +13915,7 @@
   },
   "id": "bilibili:BV1RN2EBREJb",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13958,7 +13958,7 @@
   },
   "id": "bilibili:BV1wosL62EdE",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14005,7 +14005,7 @@
   },
   "id": "bilibili:BV1vQybzKEhr",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14053,7 +14053,7 @@
   },
   "id": "bilibili:BV19BPZzjEKi",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14101,7 +14101,7 @@
   },
   "id": "bilibili:BV1f12sBDEfS",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14143,7 +14143,7 @@
   },
   "id": "bilibili:BV1hrW367Emp",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14189,7 +14189,7 @@
   },
   "id": "bilibili:BV1b2AbzsEXD",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14235,7 +14235,7 @@
   },
   "id": "bilibili:BV1v2Ht6cERH",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14284,7 +14284,7 @@
   },
   "id": "bilibili:BV1amdJB7EzS",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14331,7 +14331,7 @@
   },
   "id": "bilibili:BV1aoqJBiEdU",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14377,7 +14377,7 @@
   },
   "id": "bilibili:BV1ubyYzBE28",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14420,7 +14420,7 @@
   },
   "id": "bilibili:BV1EPDSBhEtv",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14469,7 +14469,7 @@
   },
   "id": "bilibili:BV1pqopB1EqM",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14514,7 +14514,7 @@
   },
   "id": "bilibili:BV1dEsX6TEGx",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14561,7 +14561,7 @@
   },
   "id": "bilibili:BV1wbySBXEeL",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14610,7 +14610,7 @@
   },
   "id": "bilibili:BV142rpByE78",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14652,7 +14652,7 @@
   },
   "id": "bilibili:BV1m7ddBCELw",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14698,7 +14698,7 @@
   },
   "id": "bilibili:BV1yyuA6GENb",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14747,7 +14747,7 @@
   },
   "id": "bilibili:BV1HHQiBvEh3",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14792,7 +14792,7 @@
   },
   "id": "bilibili:BV1T8J66CEEu",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14841,7 +14841,7 @@
   },
   "id": "bilibili:BV1AShE66E61",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14882,7 +14882,7 @@
   },
   "id": "bilibili:BV1ZdbP6HEkk",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14924,7 +14924,7 @@
   },
   "id": "bilibili:BV1w18J6uESe",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14965,7 +14965,7 @@
   },
   "id": "bilibili:BV12Lxj64Ejt",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15014,7 +15014,7 @@
   },
   "id": "bilibili:BV1WwYb6gEY3",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15056,7 +15056,7 @@
   },
   "id": "bilibili:BV1JmsnzMEQ1",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15099,7 +15099,7 @@
   },
   "id": "bilibili:BV1aJa869EaJ",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15147,7 +15147,7 @@
   },
   "id": "bilibili:BV1Adno6REXP",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15196,7 +15196,7 @@
   },
   "id": "bilibili:BV14zHV6zE9m",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15246,7 +15246,7 @@
   },
   "id": "bilibili:BV11iSazrEFu",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15293,7 +15293,7 @@
   },
   "id": "bilibili:BV146swzcEEZ",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15335,7 +15335,7 @@
   },
   "id": "bilibili:BV17Ps56PEg2",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15382,7 +15382,7 @@
   },
   "id": "bilibili:BV14x476YE6e",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15423,7 +15423,7 @@
   },
   "id": "bilibili:BV1M6Kr6UEtK",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15469,7 +15469,7 @@
   },
   "id": "bilibili:BV1FGaw6REvq",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15517,7 +15517,7 @@
   },
   "id": "bilibili:BV1ufx86vEe3",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15566,7 +15566,7 @@
   },
   "id": "bilibili:BV1nuWq6NENC",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15613,7 +15613,7 @@
   },
   "id": "bilibili:BV1RLxs6bEJW",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15656,7 +15656,7 @@
   },
   "id": "bilibili:BV1vDuQ6aEnd",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15700,7 +15700,7 @@
   },
   "id": "bilibili:BV1Lzywz8EVM",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15744,7 +15744,7 @@
   },
   "id": "bilibili:BV1dJ6vBoEYP",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15793,7 +15793,7 @@
   },
   "id": "bilibili:BV1xHRfByEh3",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15842,7 +15842,7 @@
   },
   "id": "bilibili:BV1V69xB8EJD",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15890,7 +15890,7 @@
   },
   "id": "bilibili:BV1YQCFzSEz7",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2026-12-31 02:16:50",
+  "last_seen": "2026-12-31 05:04:45",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15913,5 +15913,397 @@
   },
   "status": "rejected",
   "drop_reason": "Vidu广告向内容"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "vftfnn/vftdream",
+  "url": "https://www.modelscope.cn/studios/vftfnn/vftdream",
+  "title": "vftdream",
+  "author": "vftfnn",
+  "published_at": 1780366169,
+  "summary": "",
+  "cover": "https://resources.modelscope.cn/cover-presets/studio/C2_icon5_middle.jpg",
+  "stats": {
+   "stars": 3,
+   "visits": 29958
+  },
+  "extra": {
+   "tags": [
+    "spring-boot",
+    "java",
+    "backend"
+   ],
+   "status": "Running",
+   "ns": "vftfnn",
+   "creative_pick": true
+  },
+  "id": "modelscope:vftfnn/vftdream",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": false,
+   "ai_attributes": [],
+   "ai_evidence": "未知",
+   "title_zh": "vftdream",
+   "summary_zh": "这是一个名为 vftdream 的项目，由 vftfnn 创建，目前状态为运行中。项目标签包括 spring-boot、java 和 backend，但未明确提及 AI 的应用。",
+   "category": "其他",
+   "tags": [
+    "spring-boot",
+    "java",
+    "backend"
+   ],
+   "fun_score": 1,
+   "category_group": "其他",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "syxppp/SoulX-Singer-Free",
+  "url": "https://www.modelscope.cn/studios/syxppp/SoulX-Singer-Free",
+  "title": "SoulX-Singer 免费API By SXSEditor",
+  "author": "syxppp",
+  "published_at": 1794401648,
+  "summary": "为SXSEditor设计的免费SoulX-Singer推理服务",
+  "cover": "https://resources.modelscope.cn/cover-presets/studio/B1_icon5_middle.jpg",
+  "stats": {
+   "stars": 6,
+   "visits": 1269
+  },
+  "extra": {
+   "tags": [
+    "productivity-tool",
+    "creative",
+    "music-generation",
+    "audio-generation",
+    "voice-cloning",
+    "speech-synthesis"
+   ],
+   "status": "Running",
+   "ns": "syxppp",
+   "creative_pick": true
+  },
+  "id": "modelscope:syxppp/SoulX-Singer-Free",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "音乐生成",
+    "语音克隆",
+    "语音合成"
+   ],
+   "ai_evidence": "免费SoulX-Singer推理服务",
+   "title_zh": "SoulX-Singer 免费API",
+   "summary_zh": "SoulX-Singer是一个免费API，由SXSEditor设计，用于音乐生成和语音克隆，提供语音合成服务。",
+   "category": "音乐",
+   "tags": [
+    "音乐生成",
+    "语音克隆",
+    "语音合成",
+    "免费API",
+    "SXSEditor"
+   ],
+   "fun_score": 7,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "songkey/HelloMeme",
+  "url": "https://www.modelscope.cn/studios/songkey/HelloMeme",
+  "title": "HelloMeme",
+  "author": "songkey",
+  "published_at": 1734358766,
+  "summary": "",
+  "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_03b63d99-bc58-4b1f-83e9-e29222928fca.png",
+  "stats": {
+   "stars": 75,
+   "visits": 40622
+  },
+  "extra": {
+   "tags": [
+    "image-editing"
+   ],
+   "status": "Running",
+   "ns": "songkey",
+   "creative_pick": true
+  },
+  "id": "modelscope:songkey/HelloMeme",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "图像编辑"
+   ],
+   "ai_evidence": "image-editing",
+   "title_zh": "HelloMeme",
+   "summary_zh": "HelloMeme 是一个 AI 图像编辑工具，提供强大的图像编辑功能。",
+   "category": "内容创作工具",
+   "tags": [
+    "图像编辑",
+    "AI编辑"
+   ],
+   "fun_score": 7,
+   "category_group": "工具",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "zz652008382pixel/wan-video",
+  "url": "https://www.modelscope.cn/studios/zz652008382pixel/wan-video",
+  "title": "Wan2.2 TI2V-5B 视频生成",
+  "author": "zz652008382pixel",
+  "published_at": 1798352896,
+  "summary": "基于 Wan-AI/Wan2.2-TI2V-5B-Diffusers 的图文生视频 Gradio 应用，支持文生视频与图生视频，Apache License 2.0。",
+  "cover": "https://resources.modelscope.cn/cover-presets/studio/D1_icon2_middle.jpg",
+  "stats": {
+   "stars": 0,
+   "visits": 104
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "zz652008382pixel",
+   "creative_pick": true
+  },
+  "id": "modelscope:zz652008382pixel/wan-video",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "视频生成"
+   ],
+   "ai_evidence": "基于 Wan-AI/Wan2.2-TI2V-5B-Diffusers 的图文生视频 Gradio 应用",
+   "title_zh": "Wan2.2 TI2V-5B 视频生成",
+   "summary_zh": "这是一个基于 Wan-AI/Wan2.2-TI2V-5B-Diffusers 的图文生视频 Gradio 应用，支持文生视频与图生视频。",
+   "category": "视频",
+   "tags": [
+    "AI生成视频",
+    "Gradio应用"
+   ],
+   "fun_score": 7,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "dyxbeudhd123/old_photo_restoration",
+  "url": "https://www.modelscope.cn/studios/dyxbeudhd123/old_photo_restoration",
+  "title": "AI老照片修复",
+  "author": "dyxbeudhd123",
+  "published_at": 1794185638,
+  "summary": "AI老照片修复基于先进的图像去噪、人像修复增强、图像上色等模型等实现，输入一张彩色或黑白老照片，即可得到修复后彩色结果，让往日的老照片坐上时光机重焕新生。",
+  "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_52af3cc9-2582-47cf-9cb5-2706ea3b40a4.png",
+  "stats": {
+   "stars": 0,
+   "visits": 315
+  },
+  "extra": {
+   "tags": [
+    "老照片修复",
+    "人像修复增强",
+    "图像超分辨率",
+    "图像上色",
+    "图像调色",
+    "图像去噪",
+    "image-restoration"
+   ],
+   "status": "Running",
+   "ns": "dyxbeudhd123",
+   "creative_pick": true
+  },
+  "id": "modelscope:dyxbeudhd123/old_photo_restoration",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "图像去噪",
+    "人像修复增强",
+    "图像上色"
+   ],
+   "ai_evidence": "AI老照片修复基于先进的图像去噪、人像修复增强、图像上色等模型等实现",
+   "title_zh": "AI老照片修复",
+   "summary_zh": "这款AI应用利用先进的图像处理技术，可以修复老照片，实现图像去噪、人像修复和上色，让老照片焕然一新。",
+   "category": "图像艺术",
+   "tags": [
+    "老照片修复",
+    "人像修复增强",
+    "图像超分辨率",
+    "图像上色",
+    "图像去噪"
+   ],
+   "fun_score": 8,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "AI-ModelScope/laya-demo",
+  "url": "https://www.modelscope.cn/studios/AI-ModelScope/laya-demo",
+  "title": "laya-demo",
+  "author": "Jz02070540",
+  "published_at": 1789898063,
+  "summary": "",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_fe74b7c3-436a-47d4-8b21-164e6ca9d1aa.png",
+  "stats": {
+   "stars": 161,
+   "visits": 6485
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "AI-ModelScope",
+   "creative_pick": true
+  },
+  "id": "modelscope:AI-ModelScope/laya-demo",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "AI-ModelScope"
+   ],
+   "ai_evidence": "AI-ModelScope",
+   "title_zh": "Laya Demo",
+   "summary_zh": "Laya Demo 是一个由 AI-ModelScope 提供支持的在线体验应用，具体功能未知。",
+   "category": "开发工具",
+   "tags": [
+    "AI-ModelScope",
+    "在线体验"
+   ],
+   "fun_score": 3,
+   "category_group": "工具",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+  "url": "https://www.modelscope.cn/studios/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+  "title": "Kandinsky ImageSR 2.0 图像超分辨率",
+  "author": "kelseye",
+  "published_at": 1796009915,
+  "summary": "使用单步扩散模型增强图像，支持原尺寸修复以及 2×、4× 超分辨率，并可对比原图和输出细节。",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_77a08328-5567-49aa-826d-7e430db8260b.jpg",
+  "stats": {
+   "stars": 92,
+   "visits": 5103
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "kandinskylab",
+   "creative_pick": true
+  },
+  "id": "modelscope:kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "图像超分辨率"
+   ],
+   "ai_evidence": "使用单步扩散模型增强图像，支持原尺寸修复以及 2×、4× 超分辨率，并可对比原图和输出细节。",
+   "title_zh": "Kandinsky ImageSR 2.0 图像超分辨率",
+   "summary_zh": "Kandinsky ImageSR 2.0 是一款利用单步扩散模型进行图像超分辨率处理的AI应用，支持多种超分辨率级别，可增强图像细节。",
+   "category": "图像艺术",
+   "tags": [
+    "AI生成图像",
+    "图像超分辨率"
+   ],
+   "fun_score": 7,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "qbitai",
+  "source_id": "https://www.qbitai.com/2026/12/520277.html",
+  "url": "https://www.qbitai.com/2026/12/520277.html",
+  "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+  "author": "量子位",
+  "published_at": "Thu, 31 Dec 2026 03:41:23 +0000",
+  "summary": "",
+  "cover": "",
+  "stats": {},
+  "extra": {
+   "categories": [
+    "资讯",
+    "具身智能"
+   ]
+  },
+  "id": "qbitai:https://www.qbitai.com/2026/12/520277.html",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": false,
+   "ai_attributes": [],
+   "ai_evidence": "未知",
+   "title_zh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+   "summary_zh": "一篇关于具身智能模型的资讯文章，介绍了模型在任务零样本泛化和效率方面的突破。",
+   "category": "其他",
+   "tags": [
+    "具身智能",
+    "模型突破"
+   ],
+   "fun_score": 3,
+   "category_group": "其他",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "qbitai",
+  "source_id": "https://www.qbitai.com/2026/12/520260.html",
+  "url": "https://www.qbitai.com/2026/12/520260.html",
+  "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+  "author": "量子位",
+  "published_at": "Thu, 31 Dec 2026 03:16:53 +0000",
+  "summary": "让前沿模型真正服务于生产",
+  "cover": "",
+  "stats": {},
+  "extra": {
+   "categories": [
+    "资讯",
+    "Sand.ai",
+    "威云创达"
+   ]
+  },
+  "id": "qbitai:https://www.qbitai.com/2026/12/520260.html",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": false,
+   "ai_attributes": [],
+   "ai_evidence": "未知",
+   "title_zh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+   "summary_zh": "威云创达与Sand.ai合作，支持MAGI-2模型本地部署，旨在加速AI视频创作技术的应用落地。",
+   "category": "其他",
+   "tags": [
+    "AI视频创作",
+    "技术落地",
+    "Sand.ai",
+    "威云创达"
+   ],
+   "fun_score": 3,
+   "category_group": "其他",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
  }
 ]

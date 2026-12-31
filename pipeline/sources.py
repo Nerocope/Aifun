@@ -2,6 +2,8 @@
 import json, os, re, time, urllib.parse, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 
+from freshness import norm_ts
+
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 
 
@@ -72,7 +74,10 @@ def fetch_github():
             items.append({
                 "source": "github", "source_id": r["full_name"], "url": r["html_url"],
                 "title": r["name"], "author": r["owner"]["login"],
-                "published_at": r.get("created_at"), "summary": (r.get("description") or "")[:400],
+                "timestamps": {"created_at": norm_ts(r.get("created_at")),
+                               "pushed_at": norm_ts(r.get("pushed_at")),
+                               "age_basis": "created_at"},
+                "summary": (r.get("description") or "")[:400],
                 "cover": "", "stats": {"stars": r["stargazers_count"], "forks": r["forks_count"], "lang": r.get("language")},
                 "extra": {"topics": r.get("topics", [])[:8]},
             })
@@ -132,7 +137,10 @@ def fetch_modelscope():
         items.append({
             "source": "modelscope", "source_id": slug, "url": f"https://www.modelscope.cn/studios/{slug}",
             "title": title, "author": data.get("CreatedBy") or ns,
-            "published_at": data.get("CreatedTime"), "summary": desc[:400],
+            "timestamps": {"created_at": norm_ts(data.get("CreatedTime")),
+                           "updated_at": norm_ts(data.get("LastUpdatedTime")),
+                           "age_basis": "updated_at"},
+            "summary": desc[:400],
             "cover": data.get("CoverImage") or "",
             "stats": {"stars": data.get("Stars"), "visits": data.get("Visits")},
             "extra": {"tags": (data.get("Tags") or [])[:8], "status": data.get("Status"), "ns": ns,
@@ -219,7 +227,8 @@ def _bili_item(v, mid=None):
     return {
         "source": "bilibili", "source_id": bvid, "url": f"https://www.bilibili.com/video/{bvid}",
         "title": strip_html(v.get("title")), "author": v.get("author", ""),
-        "published_at": v.get("pubdate"), "summary": strip_html(v.get("description"))[:400],
+        "timestamps": {"pubdate": norm_ts(v.get("pubdate")), "age_basis": "pubdate"},
+        "summary": strip_html(v.get("description"))[:400],
         "cover": pic,
         "stats": {"play": v.get("play"), "like": v.get("like"), "danmaku": v.get("video_review")},
         "extra": {"duration": v.get("duration"), "tag": v.get("tag", "")[:200],
@@ -329,7 +338,8 @@ def fetch_qbitai():
         link = (it.findtext("link") or "").strip()
         items.append({
             "source": "qbitai", "source_id": link, "url": link, "title": strip_html(it.findtext("title")),
-            "author": "量子位", "published_at": it.findtext("pubDate"),
+            "author": "量子位",
+            "timestamps": {"pubdate": norm_ts(it.findtext("pubDate")), "age_basis": "pubdate"},
             "summary": strip_html(it.findtext("description"))[:400], "cover": "",
             "stats": {}, "extra": {"categories": [c.text for c in it.findall("category")]},
         })

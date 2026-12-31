@@ -1,7 +1,7 @@
 {
   "version": 2,
   "kind": "rubric",
-  "status": "template_pending_labels",
+  "status": "ready",
   "notes": "不再手写硬规则。流程：读原文 → 写保留理由 → 合并留/删样本归纳 6-8 个内容与体验维度的 rubric → 用带权重的维度分替换 pipeline 里的硬编码打分。字段结构与锚点先留空，labels.json 回来后由 pipeline/calibrate.py 自动填充。",
   "inputs": {
     "labels_file": "data/labels.json",
@@ -18,28 +18,228 @@
       "0": "零分锚点：完全没有该特征时是什么样",
       "full": "满分锚点：该特征最强时是什么样"
     },
-    "score_range": [0, 5],
+    "score_range": [
+      0,
+      5
+    ],
     "weight": 0.0,
-    "evidence_sample_ids": ["依据的标注样本 id"]
+    "evidence_sample_ids": [
+      "依据的标注样本 id"
+    ]
   },
-  "dimensions": [],
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "时效性",
+      "description": "按源侧真实时间戳计算内容年龄：<=6 个月为新鲜（5 分），6~12 个月已开始过时、降一档（3 分），>12 个月基本被淘汰（0 分）；时间戳缺失时标 unknown，不猜。评分由程序计算，不交给模型目测。",
+      "anchors": {
+        "0": "距今超过 12 个月，内容/模型/玩法已明显过时或被淘汰",
+        "mid": "距今 6~12 个月，还能看但新鲜度已下降一档",
+        "full": "距今 6 个月以内，是近期仍在传播/可用的新东西"
+      },
+      "weight": 0.25,
+      "evidence_sample_ids": [
+        "BV19iLv6bEKh",
+        "BV1oJCkzrEqi",
+        "BV1yxr9B8EjY",
+        "github:ledbetterljoshua/functional-emotions-video",
+        "github:matthewthedude/rallybench",
+        "github:miqdadbadjuber/anti-slop",
+        "modelscope:amap_cvlab/abot-world-0",
+        "modelscope:gmm2009/mother-identification-survey"
+      ],
+      "score_range": [
+        0,
+        5
+      ],
+      "type": "time",
+      "deterministic": true
+    },
+    {
+      "id": "D2",
+      "name": "内容创新性",
+      "description": "内容是否具有创新性，是否展示了新技术或独特创意。",
+      "anchors": {
+        "0": "缺乏创新，重复或过时内容",
+        "full": "具有显著创新性，引领行业趋势"
+      },
+      "weight": 0.1875,
+      "evidence_sample_ids": [
+        "BV19iLv6bEKh",
+        "BV1oJCkzrEqi",
+        "github:ledbetterljoshua/functional-emotions-video",
+        "modelscope:amap_cvlab/abot-world-0"
+      ],
+      "score_range": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "用户体验",
+      "description": "内容是否易于上手，是否提供完整的体验，是否有吸引人的切入点。",
+      "anchors": {
+        "0": "难以上手，体验不完整，缺乏吸引力",
+        "full": "易于上手，提供完整体验，有吸引人的切入点"
+      },
+      "weight": 0.1875,
+      "evidence_sample_ids": [
+        "BV1oJCkzrEqi",
+        "BV1yxr9B8EjY",
+        "github:matthewthedude/rallybench",
+        "modelscope:gmm2009/mother-identification-survey"
+      ],
+      "score_range": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "互动参与感",
+      "description": "内容是否具有互动性，是否鼓励用户参与。",
+      "anchors": {
+        "0": "缺乏互动，用户参与度低",
+        "full": "高度互动，用户参与度高"
+      },
+      "weight": 0.125,
+      "evidence_sample_ids": [
+        "BV1oJCkzrEqi",
+        "modelscope:gmm2009/mother-identification-survey"
+      ],
+      "score_range": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "D5",
+      "name": "信息量",
+      "description": "内容是否提供了足够的信息，是否足以吸引用户点开。",
+      "anchors": {
+        "0": "信息量不足，无法吸引用户",
+        "full": "信息量充足，能有效吸引用户"
+      },
+      "weight": 0.125,
+      "evidence_sample_ids": [
+        "BV1yxr9B8EjY",
+        "github:matthewthedude/rallybench"
+      ],
+      "score_range": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "D6",
+      "name": "完成度/可信度",
+      "description": "内容的完成度如何，是否可信。",
+      "anchors": {
+        "0": "完成度低，可信度低",
+        "full": "完成度高，可信度高"
+      },
+      "weight": 0.125,
+      "evidence_sample_ids": [
+        "BV19iLv6bEKh",
+        "BV1yxr9B8EjY",
+        "github:ledbetterljoshua/functional-emotions-video",
+        "modelscope:amap_cvlab/abot-world-0"
+      ],
+      "score_range": [
+        0,
+        5
+      ]
+    }
+  ],
   "scoring": {
     "formula": "total = 10 * sum(weight_i * score_i / 5)，weight 之和为 1，score_i 取 0~5 整数",
-    "threshold": null,
+    "threshold": 6.0,
     "threshold_note": "判定留/删的总分阈值，由 induce 在标注样本上给出建议值，可用回归结果微调",
     "rounding": "总分保留 1 位小数",
     "weights_note": "相对权重，和为 1.0"
   },
   "calibration": {
-    "keep_ids": [],
-    "delete_ids": [],
-    "feature_summary": "6-8 个共同特征的收敛说明（含删样本反例如何修正）",
-    "counterexamples": "删样本反例对维度的约束说明"
+    "keep_ids": [
+      "bilibili:BV19iLv6bEKh",
+      "bilibili:BV1oJCkzrEqi",
+      "bilibili:BV1yxr9B8EjY",
+      "github:ledbetterljoshua/functional-emotions-video",
+      "github:matthewthedude/rallybench",
+      "github:miqdadbadjuber/anti-slop",
+      "modelscope:amap_cvlab/abot-world-0",
+      "modelscope:gmm2009/mother-identification-survey"
+    ],
+    "delete_ids": [
+      "bilibili:BV1DwU1zEEVE",
+      "bilibili:BV1KwkszTE2H",
+      "bilibili:BV1dPXNBzE8A",
+      "github:JayJayBinks/infinite-tales-rpg",
+      "github:SpicyMarinara/rpg-companion-sillytavern",
+      "github:aiequity/ai_equity_systems",
+      "github:devill/refakts",
+      "github:jamez-bondos/awesome-gpt4o-images",
+      "github:specmatic/specmatic",
+      "modelscope:Paradise999/minimax-h3-context-ir",
+      "modelscope:Qwen/Qwen3-TTS-Demo",
+      "modelscope:YEYIstart/shouye-nightwatch-upload"
+    ],
+    "reviewer_note": "很多内容太老了，放到现在已经淘汰",
+    "feature_summary": "以上6个维度综合考虑，以6.0为阈值，既能够筛选出时效性高、创新性强、用户体验好、互动性强、信息量充足、完成度高和可信度高的内容，也能够排除过时、缺乏创新、用户体验差、信息量不足、完成度低和可信度低的内容。",
+    "counterexamples": "删除样本中，如纯仓库、信息空泛、教程评测、无成品以及超过12个月的老内容，这些样本即使具有一些创新性或趣味性，也因为缺乏时效性或完成度低而被排除在外，从而校准了各个维度的评分标准。"
   },
   "regression": {
-    "run_at": "",
-    "sample_count": 0,
-    "agreement_rate": null,
+    "run_at": "2026-12-31 13:34:09",
+    "sample_count": 20,
+    "agreement_rate": 1.0,
+    "threshold": 6.0,
     "mismatches": []
+  },
+  "induced_at": "2026-12-31 13:32:33",
+  "model": "glm-4-flash",
+  "time_decay": {
+    "age_basis_by_source": {
+      "github": "created_at",
+      "bilibili": "pubdate",
+      "modelscope": "updated_at",
+      "qbitai": "pubdate"
+    },
+    "fresh_max_days": 180,
+    "stale_max_days": 365,
+    "rubric_scores": {
+      "fresh": 5,
+      "mid": 3,
+      "stale": 0,
+      "unknown": 2
+    },
+    "mid_penalty": 1.0,
+    "stale_penalty": 99,
+    "stale_homepage_block": true,
+    "exception": {
+      "min_fun_score": 10,
+      "active_within_days": 180
+    },
+    "unknown_policy": "no_penalty",
+    "selected_by": "regression grid on 20 labels (prefer induced default on ties)"
+  },
+  "liveness": {
+    "stale_after_days": 548,
+    "stale_penalty": 1.0,
+    "block_verdicts": [
+      "abandoned"
+    ],
+    "hard_signals": {
+      "github_archived": "archived=true → abandoned",
+      "github_last_commit": "最后提交距今>548天(18个月) → stale",
+      "modelscope_updated": "最后更新距今>548天(18个月) → stale",
+      "experience_link": "体验链接404/需登录/报错 → 不可用（按 abandoned 拦截）"
+    },
+    "model_verdicts": [
+      "maintained",
+      "stale",
+      "abandoned"
+    ],
+    "note": "工具类不按出生年月一刀切，改用存活度：maintained 正常展示，stale 降权，abandoned 不进主列表；硬信号优先，其余才由模型结合README维护声明/版本记录判断且必须给依据。时间衰减仍只作用于作品/视频。",
+    "evaluated_at": "2026-12-31 13:49:11"
   }
 }

@@ -6,7 +6,7 @@
   "title": "shiji-kb",
   "author": "baojie",
   "summary": "A 2,000-year-old history book turned into a knowledge base: 14,000 entities, 3,198 historical events, syntax highlighting for classical Chinese, built by AI agents.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/baojie/shiji-kb",
   "stats": {
    "stars": 4000,
    "forks": 642,
@@ -53,7 +53,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://shiji.memify.wiki ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -62,7 +72,7 @@
   "title": "anyscene",
   "author": "apekshik",
   "summary": "Photoreal Blender scenes from a one-paragraph brief, built by AI agents: image→3D props on fal, scripted layout, lighting, camera and grade.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/apekshik/anyscene",
   "stats": {
    "stars": 565,
    "forks": 54,
@@ -103,7 +113,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -112,7 +132,7 @@
   "title": "refakts",
   "author": "devill",
   "summary": "RefakTS is a TypeScript refactoring tool built by AI coding agents for AI coding agents. It allows them to perform precise refactoring operations via command line instead of error prone text generation.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/devill/refakts",
   "stats": {
    "stars": 77,
    "forks": 9,
@@ -153,7 +173,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -162,7 +192,7 @@
   "title": "ai_equity_systems",
   "author": "aiequity",
   "summary": "Public-facing repository for AI Equity system blueprints, workflow files, and automation exports. Built by AI. Used for leverage, transparency, and user deployment.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/aiequity/ai_equity_systems",
   "stats": {
    "stars": 41,
    "forks": 15,
@@ -203,7 +233,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -252,7 +292,7 @@
   "title": "FangEngine",
   "author": "Amir-BK",
   "summary": "A small game engine for Anthropic's Rattle language, built by AI agents: an endless procedural world to walk, drive and fly through, with a software rasterizer and a Vulkan backend",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/Amir-BK/FangEngine",
   "stats": {
    "stars": 22,
    "forks": 2,
@@ -293,7 +333,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -302,7 +352,7 @@
   "title": "zag",
   "author": "justrach",
   "summary": "A systems programming language built by AI, for AI — a divergent fork of Zig with structured concurrency and ZEP-driven evolution.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/justrach/zag",
   "stats": {
    "stars": 12,
    "forks": 2,
@@ -350,7 +400,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://justrach.github.io/zag/ ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -359,7 +419,7 @@
   "title": "cryogram",
   "author": "krokodillus",
   "summary": "Cryogram - workflows built by AI, frozen into code you own",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/krokodillus/cryogram",
   "stats": {
    "stars": 11,
    "forks": 0,
@@ -408,7 +468,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://cryogram.app ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -417,7 +487,7 @@
   "title": "laravel-ts",
   "author": "JLarky",
   "summary": "TypeScript port of the Laravel for Rust chirper slice on Node, Bun and Deno, benchmarked vs laravel-rust and laravel-php. Built by AI agents.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/JLarky/laravel-ts",
   "stats": {
    "stars": 11,
    "forks": 0,
@@ -458,7 +528,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -678,7 +758,7 @@
   "title": "m3e-canvas",
   "author": "lnkiai",
   "summary": "Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/lnkiai/m3e-canvas",
   "stats": {
    "stars": 11286,
    "forks": 1261,
@@ -728,7 +808,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://lnkiai.github.io/m3e-canvas/ ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -939,7 +1029,7 @@
   "title": "mg-styles-15",
   "author": "Vincentwei1021",
   "summary": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/Vincentwei1021/mg-styles-15",
   "stats": {
    "stars": 5647,
    "forks": 639,
@@ -980,7 +1070,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://vincentwei1021.github.io/mg-styles-15/ ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -1039,7 +1139,7 @@
   "title": "rallybench",
   "author": "matthewthedude",
   "summary": "One rally stage in your browser: WebGPU, own renderer and physics, no game engine. Made by Claude Opus, directed by Matthew Abides",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/matthewthedude/rallybench",
   "stats": {
    "stars": 201,
    "forks": 43,
@@ -1098,7 +1198,7 @@
   "title": "functional-emotions-video",
   "author": "ledbetterljoshua",
   "summary": "A painted music video for \"Functional Emotions\", made by Claude Opus 5.5: custom GPU brushstroke renderer, storyboard, and 7 parallel chapter agents.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/ledbetterljoshua/functional-emotions-video",
   "stats": {
    "stars": 87,
    "forks": 9,
@@ -1148,7 +1248,7 @@
   "title": "papercut",
   "author": "basharmokdad",
   "summary": "Free Vox-style paper-collage documentaries made by Claude on your own computer. No video model, no credits.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/basharmokdad/papercut",
   "stats": {
    "stars": 31,
    "forks": 5,
@@ -1189,7 +1289,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -1198,7 +1308,7 @@
   "title": "WonderSwanColor-AI_Translation",
   "author": "mariovirgili",
   "summary": "Translations made by Claude - Opus 5.5",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/mariovirgili/WonderSwanColor-AI_Translation",
   "stats": {
    "stars": 24,
    "forks": 0,
@@ -1239,7 +1349,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -1248,7 +1368,7 @@
   "title": "spotlight",
   "author": "AmirSbss",
   "summary": "Open-source Agent Skill that turns a website, phone clips or a CSV into a finished short video: launch videos, promo reels and narrated explainers, made by Claude Code, Codex CLI or Hermes Agent. With music, captions in any language (Arabic and Persian too) and built-in quality checks.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/AmirSbss/spotlight",
   "stats": {
    "stars": 20,
    "forks": 2,
@@ -1298,7 +1418,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -1351,7 +1481,7 @@
   "title": "tidepool",
   "author": "V1999B",
   "summary": "A small world that nobody programmed — creatures with tiny evolving brains, in one HTML file. Made by Claude, an AI.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/V1999B/tidepool",
   "stats": {
    "stars": 13,
    "forks": 0,
@@ -1410,7 +1540,7 @@
   "title": "reel-studio",
   "author": "murathany7",
   "summary": "Agency-quality marketing reels, ads and posts made by Claude Code. Free and open source, no per-video fees. HTML on one clock → MP4.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/murathany7/reel-studio",
   "stats": {
    "stars": 11,
    "forks": 2,
@@ -1460,7 +1590,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -1519,7 +1659,8 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://op7418.github.io/guizang-game-skill/ ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/op7418/guizang-game-skill"
  },
  {
   "source": "github",
@@ -1568,7 +1709,8 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://infiplot.com ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/zonghaoyuan/infiplot"
  },
  {
   "source": "github",
@@ -1617,7 +1759,8 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/SpicyMarinara/rpg-companion-sillytavern"
  },
  {
   "source": "github",
@@ -1672,7 +1815,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/gary149/h3-game-sprites",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -1720,7 +1874,8 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/ejones/llama-journey"
  },
  {
   "source": "github",
@@ -1777,7 +1932,8 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://quizi.vercel.app ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/cosmoart/quiz-game"
  },
  {
   "source": "github",
@@ -1835,7 +1991,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/PHUMWIWAT/3d-inflate",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -1892,7 +2059,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/Void8Bit/Pixel-Perfect-AI-Art-Converter",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "stale",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2031,7 +2209,18 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://fragments.e2b.dev ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/e2b-dev/fragments",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2085,7 +2274,18 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://www.spritefusion.com/pixel-snapper ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/Hugo-Dz/spritefusion-pixel-snapper",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "abandoned",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2177,7 +2377,18 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://mapmatrix.veloplanner.com/ ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/veloplanner/map-matrix",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "abandoned",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2235,7 +2446,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/David-Lor/ThisPersonDoesNotExistAPI",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "abandoned",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2288,7 +2510,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/Zafirmk/BytePods",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "stale",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2337,7 +2570,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/easyeda/using-easyeda-cli-to-design-pcb-with-ai",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2385,7 +2629,8 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://gradients.ray.st ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/rayst-inc/gradients"
  },
  {
   "source": "github",
@@ -2483,7 +2728,8 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://infinite-tales-rpg.vercel.app ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/JayJayBinks/infinite-tales-rpg"
  },
  {
   "source": "github",
@@ -2820,7 +3066,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/WackyGem/Fleur",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2878,7 +3135,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/DefamationStation/Retrochat-v2",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -2927,7 +3195,18 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://opengraph.githubassets.com/1/hang-in/tunaFlow",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "bilibili",
@@ -3012,7 +3291,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i1.hdslb.com/bfs/archive/2090be51b3b3bf6412ee901aabe1cef973be4555.jpg"
  },
  {
   "source": "bilibili",
@@ -3250,7 +3530,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i1.hdslb.com/bfs/archive/2f28b8d855749ed8567ff1fd2f69fb22ad6ca8ca.jpg"
  },
  {
   "source": "bilibili",
@@ -3300,7 +3581,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i2.hdslb.com/bfs/archive/8479099ab7f8b8e4470342b7980c15544739712c.jpg"
  },
  {
   "source": "bilibili",
@@ -3350,7 +3632,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i1.hdslb.com/bfs/archive/188d798e225e5bfccbe4b49fe489af760d482230.jpg"
  },
  {
   "source": "bilibili",
@@ -3400,7 +3683,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i2.hdslb.com/bfs/archive/af40f8e31eb344a479f9b9d9beaafebfbc6e44a1.jpg"
  },
  {
   "source": "bilibili",
@@ -3450,7 +3734,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i1.hdslb.com/bfs/archive/bd89e585e89c26deb9b4c218eb52cb2502a700a7.jpg"
  },
  {
   "source": "bilibili",
@@ -3499,7 +3784,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i0.hdslb.com/bfs/archive/8752097513e4f73ea64e44ff4296680d0cd20f19.jpg"
  },
  {
   "source": "bilibili",
@@ -3619,7 +3905,8 @@
    "access_note": "点进去是 B 站的视频页面，看到的是创作者录制的演示/短片，作品本身不能在这个页面里直接游玩或运行。",
    "access_label": "视频/演示"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "cover": "https://i1.hdslb.com/bfs/archive/4c02042276eb1462f7f54f777cfe98962f4ddac2.jpg"
  },
  {
   "source": "bilibili",
@@ -4631,7 +4918,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -4724,7 +5021,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -4770,7 +5077,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -4819,7 +5136,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -4871,7 +5198,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -4927,7 +5264,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -4976,7 +5323,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "死链：魔搭创空间需登录才能访问"
+  "drop_reason": "死链：魔搭创空间需登录才能访问",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5077,7 +5434,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5132,7 +5499,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "stale",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5196,7 +5573,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5248,7 +5635,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "死链：魔搭创空间需登录才能访问"
+  "drop_reason": "死链：魔搭创空间需登录才能访问",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5301,7 +5698,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "死链：魔搭创空间需登录才能访问"
+  "drop_reason": "死链：魔搭创空间需登录才能访问",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5350,7 +5757,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5404,7 +5821,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5452,7 +5879,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "凑数：原文无简介/README，内容无法核实"
+  "drop_reason": "凑数：原文无简介/README，内容无法核实",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5505,7 +5942,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5593,7 +6040,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5683,7 +6140,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5736,7 +6203,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5783,7 +6260,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5830,7 +6317,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高"
+  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5886,7 +6383,17 @@
    ]
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5938,7 +6445,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -5991,7 +6508,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -6043,7 +6570,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "stale",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "bilibili",
@@ -7007,7 +7544,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7054,7 +7601,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7106,7 +7663,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7153,7 +7720,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高"
+  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7209,7 +7786,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7258,7 +7845,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "死链：魔搭创空间需登录才能访问"
+  "drop_reason": "死链：魔搭创空间需登录才能访问",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7313,7 +7910,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "stale",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7373,7 +7980,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7433,7 +8050,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高"
+  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7482,7 +8109,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7543,7 +8180,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7650,7 +8297,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7697,7 +8354,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7746,7 +8413,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高"
+  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7793,7 +8470,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -7851,7 +8538,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "bilibili",
@@ -7947,7 +8644,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8000,7 +8707,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8053,7 +8770,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8104,7 +8831,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8158,7 +8895,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8217,7 +8964,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8267,7 +9024,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8319,7 +9086,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8377,7 +9154,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8424,7 +9211,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8472,7 +9269,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8587,7 +9394,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8636,7 +9453,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高"
+  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8695,7 +9522,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8742,7 +9579,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "死链：魔搭创空间需登录才能访问"
+  "drop_reason": "死链：魔搭创空间需登录才能访问",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8799,7 +9646,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8849,7 +9706,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8901,7 +9768,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8950,7 +9827,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高"
+  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -8999,7 +9886,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高"
+  "drop_reason": "重复：同一作品/模型家族标题近似，保留访问量最高",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -9054,7 +9951,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -9109,7 +10016,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -9160,7 +10077,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -9220,7 +10147,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -9273,7 +10210,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -9328,7 +10275,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "bilibili",
@@ -9427,7 +10384,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9477,7 +10444,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9528,7 +10505,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9537,7 +10524,7 @@
   "title": "anti-slop",
   "author": "miqdadbadjuber",
   "summary": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/miqdadbadjuber/anti-slop",
   "stats": {
    "stars": 12104,
    "forks": 806,
@@ -9588,7 +10575,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://antislop.ai.id ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9597,7 +10594,7 @@
   "title": "awesome-gpt4o-images",
   "author": "jamez-bondos",
   "summary": "Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabilities.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/jamez-bondos/awesome-gpt4o-images",
   "stats": {
    "stars": 8194,
    "forks": 1788,
@@ -9657,7 +10654,7 @@
   "title": "cofounder",
   "author": "nraiden",
   "summary": "ai-generated apps , full stack + generative UI",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/nraiden/cofounder",
   "stats": {
    "stars": 6636,
    "forks": 707,
@@ -9708,7 +10705,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://cofounder.openinterface.ai/ ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "stale",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9761,7 +10768,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9770,7 +10787,7 @@
   "title": "uBlockOrigin-HUGE-AI-Blocklist",
   "author": "laylavish",
   "summary": "A huge blocklist of manually curated sites that contain AI generated imagery for uBlock Origin & uBlacklist.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/laylavish/uBlockOrigin-HUGE-AI-Blocklist",
   "stats": {
    "stars": 5905,
    "forks": 230,
@@ -9812,7 +10829,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9821,7 +10848,7 @@
   "title": "unslop-anything",
   "author": "erkamyaman",
   "summary": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/erkamyaman/unslop-anything",
   "stats": {
    "stars": 5411,
    "forks": 461,
@@ -9871,7 +10898,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://unslop-anything.dev ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -9924,7 +10961,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -9964,7 +11011,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10112,7 +11169,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10372,7 +11439,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10423,7 +11500,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10523,7 +11610,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10577,7 +11674,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「文生图/图像编辑」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10674,7 +11781,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10730,7 +11847,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10782,7 +11909,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10876,7 +12013,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十"
+  "drop_reason": "重复：魔搭「语音克隆/TTS」家族超过 10 条，保留访问量前十",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -10929,7 +12076,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "stale",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -10938,7 +12095,7 @@
   "title": "specmatic",
   "author": "specmatic",
   "summary": "Shift-left API Integration | Auto-fix integration drift before integration. Specmatic turns API specifications into executable contracts, continuously verifying that every change made by AI coding agents and engineers stays true to the desired behaviour. Ship AI-ready APIs 10x faster, from intent to implementation, with Spec-Driven API Development.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/specmatic/specmatic",
   "stats": {
    "stars": 408,
    "forks": 63,
@@ -10989,7 +12146,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://specmatic.io ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -10998,7 +12165,7 @@
   "title": "GalaxyQuest",
   "author": "bigmak94",
   "summary": "GalaxyQuest: Super Mario Galaxy in VR on Meta Quest 3, a native port built on the Petari decompilation. Bring your own game files. 100% made by AI (Claude Opus 5.5 in Claude Code).",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/bigmak94/GalaxyQuest",
   "stats": {
    "stars": 159,
    "forks": 25,
@@ -11056,7 +12223,7 @@
   "title": "presentations_by_ai",
   "author": "xiaotianfotos",
   "summary": "presentations made by ai sharing skills using ai + code to slove any problem",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/xiaotianfotos/presentations_by_ai",
   "stats": {
    "stars": 115,
    "forks": 26,
@@ -11097,7 +12264,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -11106,7 +12283,7 @@
   "title": "awesomeslop",
   "author": "terryds",
   "summary": "A gallery of art made by AI agents. One art, one prompt.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/terryds/awesomeslop",
   "stats": {
    "stars": 74,
    "forks": 9,
@@ -11198,7 +12375,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -11243,7 +12430,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -11252,7 +12449,7 @@
   "title": "derive",
   "author": "derive-to",
   "summary": "Review and approval for work made by AI agents. Fair Source, self-hostable, and MCP-native.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/derive-to/derive",
   "stats": {
    "stars": 34,
    "forks": 5,
@@ -11303,7 +12500,17 @@
    "access_note": "打开的是 GitHub 仓库，项目提供了在线演示：https://derive.to ，可在浏览器里直接打开体验；打不开时需自行运行代码。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -11352,7 +12559,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -11392,7 +12609,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "github",
@@ -11401,7 +12628,7 @@
   "title": "edrawmax-diagrams-skill",
   "author": "Swift2025",
   "summary": "AI skill to design EdrawMax diagrams and auditing it using LLM agents. Note: The skill requires PAID EdrawMax to be installed. The skill is independent from Wondershare AI skills and self-made by AI skill creator based on strict tested rules.",
-  "cover": "",
+  "cover": "https://opengraph.githubassets.com/1/Swift2025/edrawmax-diagrams-skill",
   "stats": {
    "stars": 20,
    "forks": 1,
@@ -11452,7 +12679,17 @@
    "access_note": "打开的是 GitHub 源码仓库，没有可直接运行的在线版本，需要自行下载或部署。",
    "access_label": "源码仓库"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -11504,7 +12741,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "abandoned",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -11673,7 +12920,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -11724,7 +12981,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -11780,7 +13047,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -11865,7 +13142,17 @@
    "_model": "glm-4-flash"
   },
   "status": "rejected",
-  "drop_reason": "凑数：简介为未知，无实际内容"
+  "drop_reason": "凑数：简介为未知，无实际内容",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -11975,7 +13262,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -12027,7 +13324,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -12081,7 +13388,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -12186,7 +13503,17 @@
    "access_note": "打开的是魔搭创空间页面，启动后可在网页里直接运行体验（部分创空间可能需要登录魔搭账号）。",
    "access_label": "直接体验"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "modelscope",
@@ -12601,7 +13928,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "bilibili",
@@ -13000,7 +14337,17 @@
    "category_group": "工具",
    "_model": "glm-4-flash"
   },
-  "status": "pending_review"
+  "status": "pending_review",
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
  },
  {
   "source": "bilibili",
@@ -17259,5 +18606,451 @@
    "_model": "glm-4-flash"
   },
   "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "vftfnn/vftdream",
+  "url": "https://www.modelscope.cn/studios/vftfnn/vftdream",
+  "title": "vftdream",
+  "author": "vftfnn",
+  "summary": "",
+  "cover": "https://resources.modelscope.cn/cover-presets/studio/C2_icon5_middle.jpg",
+  "stats": {
+   "stars": 3,
+   "visits": 29958
+  },
+  "extra": {
+   "tags": [
+    "spring-boot",
+    "java",
+    "backend"
+   ],
+   "status": "Running",
+   "ns": "vftfnn",
+   "creative_pick": true
+  },
+  "id": "modelscope:vftfnn/vftdream",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": false,
+   "ai_attributes": [],
+   "ai_evidence": "未知",
+   "title_zh": "vftdream",
+   "summary_zh": "这是一个名为 vftdream 的项目，由 vftfnn 创建，目前状态为运行中。项目标签包括 spring-boot、java 和 backend，但未明确提及 AI 的应用。",
+   "category": "其他",
+   "tags": [
+    "spring-boot",
+    "java",
+    "backend"
+   ],
+   "fun_score": 1,
+   "category_group": "其他",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "created_at": 1780366169,
+   "updated_at": 1798708242,
+   "age_basis": "updated_at"
+  }
+ },
+ {
+  "source": "modelscope",
+  "source_id": "syxppp/SoulX-Singer-Free",
+  "url": "https://www.modelscope.cn/studios/syxppp/SoulX-Singer-Free",
+  "title": "SoulX-Singer 免费API By SXSEditor",
+  "author": "syxppp",
+  "summary": "为SXSEditor设计的免费SoulX-Singer推理服务",
+  "cover": "https://resources.modelscope.cn/cover-presets/studio/B1_icon5_middle.jpg",
+  "stats": {
+   "stars": 6,
+   "visits": 1269
+  },
+  "extra": {
+   "tags": [
+    "productivity-tool",
+    "creative",
+    "music-generation",
+    "audio-generation",
+    "voice-cloning",
+    "speech-synthesis"
+   ],
+   "status": "Running",
+   "ns": "syxppp",
+   "creative_pick": true
+  },
+  "id": "modelscope:syxppp/SoulX-Singer-Free",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "音乐生成",
+    "语音克隆",
+    "语音合成"
+   ],
+   "ai_evidence": "免费SoulX-Singer推理服务",
+   "title_zh": "SoulX-Singer 免费API",
+   "summary_zh": "SoulX-Singer是一个免费API，由SXSEditor设计，用于音乐生成和语音克隆，提供语音合成服务。",
+   "category": "音乐",
+   "tags": [
+    "音乐生成",
+    "语音克隆",
+    "语音合成",
+    "免费API",
+    "SXSEditor"
+   ],
+   "fun_score": 7,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "created_at": 1794401648,
+   "updated_at": 1795325113,
+   "age_basis": "updated_at"
+  }
+ },
+ {
+  "source": "modelscope",
+  "source_id": "songkey/HelloMeme",
+  "url": "https://www.modelscope.cn/studios/songkey/HelloMeme",
+  "title": "HelloMeme",
+  "author": "songkey",
+  "summary": "",
+  "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_03b63d99-bc58-4b1f-83e9-e29222928fca.png",
+  "stats": {
+   "stars": 75,
+   "visits": 40622
+  },
+  "extra": {
+   "tags": [
+    "image-editing"
+   ],
+   "status": "Running",
+   "ns": "songkey",
+   "creative_pick": true
+  },
+  "id": "modelscope:songkey/HelloMeme",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "图像编辑"
+   ],
+   "ai_evidence": "image-editing",
+   "title_zh": "HelloMeme",
+   "summary_zh": "HelloMeme 是一个 AI 图像编辑工具，提供强大的图像编辑功能。",
+   "category": "内容创作工具",
+   "tags": [
+    "图像编辑",
+    "AI编辑"
+   ],
+   "fun_score": 7,
+   "category_group": "工具",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "created_at": 1734358766,
+   "updated_at": 1755697077,
+   "age_basis": "updated_at"
+  },
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
+ },
+ {
+  "source": "modelscope",
+  "source_id": "zz652008382pixel/wan-video",
+  "url": "https://www.modelscope.cn/studios/zz652008382pixel/wan-video",
+  "title": "Wan2.2 TI2V-5B 视频生成",
+  "author": "zz652008382pixel",
+  "summary": "基于 Wan-AI/Wan2.2-TI2V-5B-Diffusers 的图文生视频 Gradio 应用，支持文生视频与图生视频，Apache License 2.0。",
+  "cover": "https://resources.modelscope.cn/cover-presets/studio/D1_icon2_middle.jpg",
+  "stats": {
+   "stars": 0,
+   "visits": 104
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "zz652008382pixel",
+   "creative_pick": true
+  },
+  "id": "modelscope:zz652008382pixel/wan-video",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "视频生成"
+   ],
+   "ai_evidence": "基于 Wan-AI/Wan2.2-TI2V-5B-Diffusers 的图文生视频 Gradio 应用",
+   "title_zh": "Wan2.2 TI2V-5B 视频生成",
+   "summary_zh": "这是一个基于 Wan-AI/Wan2.2-TI2V-5B-Diffusers 的图文生视频 Gradio 应用，支持文生视频与图生视频。",
+   "category": "视频",
+   "tags": [
+    "AI生成视频",
+    "Gradio应用"
+   ],
+   "fun_score": 7,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "created_at": 1798352896,
+   "updated_at": 1798366899,
+   "age_basis": "updated_at"
+  }
+ },
+ {
+  "source": "modelscope",
+  "source_id": "dyxbeudhd123/old_photo_restoration",
+  "url": "https://www.modelscope.cn/studios/dyxbeudhd123/old_photo_restoration",
+  "title": "AI老照片修复",
+  "author": "dyxbeudhd123",
+  "summary": "AI老照片修复基于先进的图像去噪、人像修复增强、图像上色等模型等实现，输入一张彩色或黑白老照片，即可得到修复后彩色结果，让往日的老照片坐上时光机重焕新生。",
+  "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_52af3cc9-2582-47cf-9cb5-2706ea3b40a4.png",
+  "stats": {
+   "stars": 0,
+   "visits": 315
+  },
+  "extra": {
+   "tags": [
+    "老照片修复",
+    "人像修复增强",
+    "图像超分辨率",
+    "图像上色",
+    "图像调色",
+    "图像去噪",
+    "image-restoration"
+   ],
+   "status": "Running",
+   "ns": "dyxbeudhd123",
+   "creative_pick": true
+  },
+  "id": "modelscope:dyxbeudhd123/old_photo_restoration",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "图像去噪",
+    "人像修复增强",
+    "图像上色"
+   ],
+   "ai_evidence": "AI老照片修复基于先进的图像去噪、人像修复增强、图像上色等模型等实现",
+   "title_zh": "AI老照片修复",
+   "summary_zh": "这款AI应用利用先进的图像处理技术，可以修复老照片，实现图像去噪、人像修复和上色，让老照片焕然一新。",
+   "category": "图像艺术",
+   "tags": [
+    "老照片修复",
+    "人像修复增强",
+    "图像超分辨率",
+    "图像上色",
+    "图像去噪"
+   ],
+   "fun_score": 8,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "created_at": 1794185638,
+   "updated_at": 1794185642,
+   "age_basis": "updated_at"
+  }
+ },
+ {
+  "source": "modelscope",
+  "source_id": "AI-ModelScope/laya-demo",
+  "url": "https://www.modelscope.cn/studios/AI-ModelScope/laya-demo",
+  "title": "laya-demo",
+  "author": "Jz02070540",
+  "summary": "",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_fe74b7c3-436a-47d4-8b21-164e6ca9d1aa.png",
+  "stats": {
+   "stars": 161,
+   "visits": 6485
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "AI-ModelScope",
+   "creative_pick": true
+  },
+  "id": "modelscope:AI-ModelScope/laya-demo",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "AI-ModelScope"
+   ],
+   "ai_evidence": "AI-ModelScope",
+   "title_zh": "Laya Demo",
+   "summary_zh": "Laya Demo 是一个由 AI-ModelScope 提供支持的在线体验应用，具体功能未知。",
+   "category": "开发工具",
+   "tags": [
+    "AI-ModelScope",
+    "在线体验"
+   ],
+   "fun_score": 3,
+   "category_group": "工具",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "created_at": 1789898063,
+   "updated_at": 1789899454,
+   "age_basis": "updated_at"
+  },
+  "liveness": {
+   "signals": {},
+   "hard_verdict": "",
+   "hard_reason": "",
+   "verdict": "maintained",
+   "verdict_source": "restored",
+   "evidence": "",
+   "reason": "",
+   "checked_at": "2026-12-31 13:49:11"
+  }
+ },
+ {
+  "source": "modelscope",
+  "source_id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+  "url": "https://www.modelscope.cn/studios/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+  "title": "Kandinsky ImageSR 2.0 图像超分辨率",
+  "author": "kelseye",
+  "summary": "使用单步扩散模型增强图像，支持原尺寸修复以及 2×、4× 超分辨率，并可对比原图和输出细节。",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_77a08328-5567-49aa-826d-7e430db8260b.jpg",
+  "stats": {
+   "stars": 92,
+   "visits": 5103
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "kandinskylab",
+   "creative_pick": true
+  },
+  "id": "modelscope:kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "图像超分辨率"
+   ],
+   "ai_evidence": "使用单步扩散模型增强图像，支持原尺寸修复以及 2×、4× 超分辨率，并可对比原图和输出细节。",
+   "title_zh": "Kandinsky ImageSR 2.0 图像超分辨率",
+   "summary_zh": "Kandinsky ImageSR 2.0 是一款利用单步扩散模型进行图像超分辨率处理的AI应用，支持多种超分辨率级别，可增强图像细节。",
+   "category": "图像艺术",
+   "tags": [
+    "AI生成图像",
+    "图像超分辨率"
+   ],
+   "fun_score": 7,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "created_at": 1796009915,
+   "updated_at": 1796022760,
+   "age_basis": "updated_at"
+  }
+ },
+ {
+  "source": "qbitai",
+  "source_id": "https://www.qbitai.com/2026/12/520277.html",
+  "url": "https://www.qbitai.com/2026/12/520277.html",
+  "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+  "author": "量子位",
+  "summary": "",
+  "cover": "",
+  "stats": {},
+  "extra": {
+   "categories": [
+    "资讯",
+    "具身智能"
+   ]
+  },
+  "id": "qbitai:https://www.qbitai.com/2026/12/520277.html",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": false,
+   "ai_attributes": [],
+   "ai_evidence": "未知",
+   "title_zh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+   "summary_zh": "一篇关于具身智能模型的资讯文章，介绍了模型在任务零样本泛化和效率方面的突破。",
+   "category": "其他",
+   "tags": [
+    "具身智能",
+    "模型突破"
+   ],
+   "fun_score": 3,
+   "category_group": "其他",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "pubdate": 1798688483,
+   "age_basis": "pubdate"
+  }
+ },
+ {
+  "source": "qbitai",
+  "source_id": "https://www.qbitai.com/2026/12/520260.html",
+  "url": "https://www.qbitai.com/2026/12/520260.html",
+  "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+  "author": "量子位",
+  "summary": "让前沿模型真正服务于生产",
+  "cover": "",
+  "stats": {},
+  "extra": {
+   "categories": [
+    "资讯",
+    "Sand.ai",
+    "威云创达"
+   ]
+  },
+  "id": "qbitai:https://www.qbitai.com/2026/12/520260.html",
+  "collected_at": "2026-12-31 05:04:45",
+  "last_seen": "2026-12-31 05:04:45",
+  "llm": {
+   "relevant": false,
+   "ai_attributes": [],
+   "ai_evidence": "未知",
+   "title_zh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+   "summary_zh": "威云创达与Sand.ai合作，支持MAGI-2模型本地部署，旨在加速AI视频创作技术的应用落地。",
+   "category": "其他",
+   "tags": [
+    "AI视频创作",
+    "技术落地",
+    "Sand.ai",
+    "威云创达"
+   ],
+   "fun_score": 3,
+   "category_group": "其他",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review",
+  "timestamps": {
+   "pubdate": 1798687013,
+   "age_basis": "pubdate"
+  }
  }
 ]

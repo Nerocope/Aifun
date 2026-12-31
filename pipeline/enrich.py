@@ -238,13 +238,14 @@ def main():
     print(f"provider={provider['name']} model={provider['model']}")
     raw = json.loads((DATA / "raw.json").read_text(encoding="utf-8"))
     out_path = DATA / "items.json"
-    done, old_meta = {}, {}
+    done, old_meta, old_items = {}, {}, {}
     if out_path.exists():
         for it in json.loads(out_path.read_text(encoding="utf-8")):
             if it.get("llm", {}).get("relevant") is not None:
                 done[it["id"]] = it["llm"]
             old_meta[it["id"]] = {"status": it.get("status", "pending_review"),
                                   "drop_reason": it.get("drop_reason", "")}
+            old_items[it["id"]] = it
     pending = [r for r in raw if r["id"] not in done]
     print(f"raw={len(raw)} cached={len(done)} pending={len(pending)}")
     results = {}
@@ -255,15 +256,25 @@ def main():
             results[r["id"]] = f.result()
             print(f"[{i}/{len(pending)}] {r['title'][:32]} -> {results[r['id']].get('relevant')} {results[r['id']].get('error','')}", flush=True)
     items = []
+    seen = set()
     for r in raw:
         llm = results.get(r["id"]) or done.get(r["id"])
+        old = old_items.get(r["id"], {})
         item = dict(r)
+        for k in ("cover", "liveness", "timestamps"):
+            if not item.get(k) and old.get(k):
+                item[k] = old[k]
         item["llm"] = llm
         meta = old_meta.get(r["id"], {})
         item["status"] = meta.get("status", "pending_review")
         if meta.get("drop_reason"):
             item["drop_reason"] = meta["drop_reason"]
         items.append(item)
+        seen.add(r["id"])
+    # raw 缺失但 items.json 已有的历史条目不能因为重建而丢失
+    for old_id, old in old_items.items():
+        if old_id not in seen and old.get("llm", {}).get("relevant") is not None:
+            items.append(old)
     out_path.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
     ok = [i for i in items if i["llm"].get("relevant")]
     bad = [i for i in items if i["llm"].get("relevant") is False]

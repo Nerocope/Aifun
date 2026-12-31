@@ -28,10 +28,11 @@ def main():
     if raw_path.exists():
         for it in json.loads(raw_path.read_text(encoding="utf-8")):
             existing[it["id"]] = it
-    elif (DATA / "items.json").exists():
-        # 云端仓库不含 raw.json（已 gitignore），从已提交的 items.json 恢复历史条目
+    if (DATA / "items.json").exists():
+        # 历史条目以 items.json 为准补齐：云端没有 raw.json，本地 raw 也可能漏掉过条目
         for it in json.loads((DATA / "items.json").read_text(encoding="utf-8")):
-            existing[it["id"]] = {k: v for k, v in it.items() if k not in ("llm", "status", "drop_reason")}
+            if it["id"] not in existing:
+                existing[it["id"]] = {k: v for k, v in it.items() if k not in ("llm", "status", "drop_reason")}
     old_health = {}
     if health_path.exists():
         old_health = (json.loads(health_path.read_text(encoding="utf-8")).get("sources") or {})
@@ -60,6 +61,10 @@ def main():
             it["id"] = f"{it['source']}:{it['source_id']}"
             it["collected_at"] = now
             it.pop("last_seen", None)
+            old = existing.get(it["id"]) or {}
+            for k in ("cover", "timestamps"):
+                if not it.get(k) and old.get(k):
+                    it[k] = old[k]
             existing[it["id"]] = it
             new_count += 1
         if items and not notes:

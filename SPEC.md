@@ -16,12 +16,12 @@
   - 量子位 RSS：多为新闻，命中率低，保留作补充。
 - 不可用（保留适配器与原因）：itch.io（直连被拒 WinError 10061，需代理，已禁用）；ModelScope 旧列表接口 404 但 sitemap + 详情 API 可用；Gitee 匿名搜索返回空；机器之心 RSS 反爬 HTML。
 - 每个源独立采集，单源失败不影响其他源；每次运行写入 `data/health.json`（status/count/elapsed/last_success_at/reason）。
-- 新增来源：在 `sources.py` 加一个返回 `(items, notes)` 的适配器并注册进 `ADAPTERS`，字段：`source, source_id, url, title, author, published_at, summary, cover, stats, extra`。
+- 新增来源：在 `sources.py` 加一个返回 `(items, notes)` 的适配器并注册进 `ADAPTERS`，字段：`source, source_id, url, title, author, timestamps, summary, cover, stats, extra`；`timestamps` 存源侧硬时间戳（epoch 秒，缺失为 `unknown`）+ `age_basis`。
 
 ## 内容处理流程
 1. `pipeline/collect.py`：跑各适配器，失败不影响其他源，输出 `data/raw.json` + `data/collect_report.json`。
 2. `pipeline/enrich.py`：每条内容一次 LLM 调用（配置见 `config/llm.json`），输出相关性、AI 属性与证据、中文标题、简介、主分类、标签（可多个）、趣味评分 1-10；魔搭创空间与 B 站有额外的来源判定规则；已有结果会缓存跳过，输出 `data/items.json`。改分类口径后可跑 `--reclassify`（仅缺失/其他）或 `--reclassify-all`（全量重判）。
-3. `pipeline/build.py`：只发布 `relevant=true` 的条目，输出 `site/` 和待复核清单 `data/review_queue.json`。
+3. `pipeline/build.py`：只发布 `relevant=true` 且 `category_group∈{作品,工具}` 的条目，输出 `site/` 与封面报告 `data/cover_report.json`。普通构建只读 `data/cover_cache.json`、不联网、不写 `data/items.json`；`--fetch-covers` 显式联网补取并校验封面后写回数据与缓存。视频类封面不可达时从发布列表排除并记录原因；非视频不可达回退书票；未校验时保留全部条目并在报告标明。
 
 ## 分类口径
 - 主分类唯一，`category_group` 分两组：
@@ -30,17 +30,17 @@
   - 其他：无法归类。
 - `tags` 允许一条内容多个标签（0~5 个），不影响唯一主分类。
 
-## 页面清单（纯 HTML + CSS，零 JS 依赖，共 5 个文件）
-- `site/index.html`：首页，只放能玩能看能直接体验的作品（游戏/视频/图像艺术/音乐/实验），按趣味分排序；分类筛选用纯 CSS radio 实现。
-- `site/tools.html`：工具库二级入口（内容创作/开发/生产力），同样纯 CSS 筛选；首页只通过顶部导航链接进入。
-- `site/details.html`：全部详情区（作品+工具），用 CSS `:target` 显示 `#i-<id>` 对应条目，刷新/直链不 404；返回链接按作品/工具回到对应列表。
-- `site/style.css`：公共样式（深色、桌面多列、手机单列），含封面缺失时的类目色块 + 类型图标兜底样式。
-- `site/items.json`：发布数据（供数据复用，页面本身不依赖 JS 读取）。
-- 约束：卡片与导航全部是真实 `<a href>`；本地双击 `index.html`（file://）与部署后行为一致。
+## 页面清单（纯 HTML + CSS，零 JS 依赖，共 15 个文件）
+- `site/index.html`：首页（编辑导语 + 封面头条 + 作品/工具精选 + 时效规则 + 封面说明）。
+- `site/works.html` / `site/tools.html`：作品画廊 / 工具索引；分类筛选为静态多页链接（`works-<slug>.html` / `tools-<slug>.html`，当前 10 个分类页）。
+- `site/details.html`：全部条目详情与总索引（162 条），用 CSS `:target` 显示 `#d-<hash>` 对应条目；未命中锚点时显示总索引，命中时用相邻兄弟选择器隐藏索引（不依赖 `:has`）。
+- `site/assets/style.css`：公共样式（纸上档案风，CSS 变量；工具盒装 / 程序深色终端语义；无封面书票按分类变体）。
+- 顶部导航含可配置的上级站入口「↖ Flow 上级站」（`--parent-site`，默认 `../`，`--no-parent-site` 可关闭），挂载在 Flow `/ai-fun/` 下可一键返回主站。
+- 约束：卡片与导航全部是真实 `<a href>`，无 `<script>`、无内联 `on*` 属性；卡片外层「直达原页」新标签打开（`rel="noopener noreferrer"`），无有效链接时不渲染；本地双击 `index.html`（file://）与部署后行为一致；产物不含内部审阅页；页面不展示规则/缓存/构建/评分算法等生产过程说明。
 
 ## 部署方式
 - Trae 一键部署，仅接受静态产物：`site/` 必须有非空 `index.html`，文件数 ≤ 99，总体积 ≤ 50 MiB；只能在会话内手动发起。
-- 当前产物 54 个文件、约 102 KiB，满足限制。
+- 当前产物 15 个文件、约 1.5 MiB，满足限制。
 - 采集/构建与部署解耦：先跑完脚本，再在会话里发起部署。
 
 ## 里程碑

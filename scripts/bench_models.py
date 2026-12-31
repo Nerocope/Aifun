@@ -13,7 +13,7 @@ print("batch:", len(sample), [x["id"][:18] for x in sample])
 report = {}
 samples_out = {}
 for name, cfg in enrich.CFG["providers"].items():
-    key = os.environ.get(cfg["api_key_env"], "")
+    key = enrich.secret(cfg["api_key_env"])
     if not key:
         report[name] = {"status": "skipped", "reason": f"缺少 {cfg['api_key_env']}"}
         print(name, "SKIP", report[name]["reason"])

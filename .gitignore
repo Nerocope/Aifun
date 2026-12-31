@@ -6,6 +6,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+config/local_secrets.json
 
 # 原始抓取缓存、运行记录、本地临时产物
 data/raw.json

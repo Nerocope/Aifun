@@ -46,13 +46,29 @@ SOURCE_RULES = {
 }
 
 
+SECRETS_FILE = ROOT / "config" / "local_secrets.json"
+
+
+def secret(name):
+    """优先读环境变量，读不到再读本地忽略的 config/local_secrets.json。"""
+    v = os.environ.get(name, "")
+    if v:
+        return v
+    if SECRETS_FILE.exists():
+        try:
+            return str(json.loads(SECRETS_FILE.read_text(encoding="utf-8")).get(name) or "")
+        except Exception:
+            return ""
+    return ""
+
+
 def resolve_provider(name=None):
     name = name or os.environ.get("AIQ_PROVIDER") or CFG["default"]
     p = dict(CFG["providers"][name])
     p["name"] = name
-    p["api_key"] = os.environ.get(p["api_key_env"], "")
+    p["api_key"] = secret(p["api_key_env"])
     if not p["api_key"]:
-        raise RuntimeError(f"缺少环境变量 {p['api_key_env']}")
+        raise RuntimeError(f"缺少密钥 {p['api_key_env']}（环境变量或 config/local_secrets.json）")
     return p
 
 PROMPT = """你是"AI 奇趣"内容站的编辑。判断下面这条内容是否值得收录。

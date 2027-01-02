@@ -13,7 +13,7 @@
   "summary": "A 2,000-year-old history book turned into a knowledge base: 14,000 entities, 3,198 historical events, syntax highlighting for classical Chinese, built by AI agents.",
   "cover": "https://opengraph.githubassets.com/1/baojie/shiji-kb",
   "stats": {
-   "stars": 4001,
+   "stars": 4003,
    "forks": 642,
    "lang": "HTML"
   },
@@ -27,8 +27,8 @@
    ]
   },
   "id": "github:baojie/shiji-kb",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -79,7 +79,7 @@
   "summary": "Photoreal Blender scenes from a one-paragraph brief, built by AI agents: image→3D props on fal, scripted layout, lighting, camera and grade.",
   "cover": "https://opengraph.githubassets.com/1/apekshik/anyscene",
   "stats": {
-   "stars": 577,
+   "stars": 579,
    "forks": 56,
    "lang": "Python"
   },
@@ -87,8 +87,8 @@
    "topics": []
   },
   "id": "github:apekshik/anyscene",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -147,8 +147,8 @@
    "topics": []
   },
   "id": "github:devill/refakts",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -207,8 +207,8 @@
    "topics": []
   },
   "id": "github:aiequity/ai_equity_systems",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -270,8 +270,8 @@
    ]
   },
   "id": "github:virtuehearts/ceti-node",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [
@@ -293,7 +293,7 @@
   "author": "Amir-BK",
   "timestamps": {
    "created_at": 1797641012,
-   "pushed_at": 1798723768,
+   "pushed_at": 1798834268,
    "age_basis": "created_at"
   },
   "summary": "A small game engine for Anthropic's Rattle language, built by AI agents: an endless procedural world to walk, drive and fly through, with a software rasterizer and a Vulkan backend",
@@ -307,8 +307,8 @@
    "topics": []
   },
   "id": "github:Amir-BK/FangEngine",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -374,8 +374,8 @@
    ]
   },
   "id": "github:justrach/zag",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -443,8 +443,8 @@
    ]
   },
   "id": "github:krokodillus/cryogram",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -502,8 +502,8 @@
    "topics": []
   },
   "id": "github:JLarky/laravel-ts",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -571,8 +571,8 @@
    ]
   },
   "id": "github:DeveloperSarim/FlowForge",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -611,7 +611,7 @@
   },
   "id": "github:shanraisshan/claude-code-best-practice",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1761920128,
    "pushed_at": 1798693373,
@@ -655,7 +655,7 @@
   },
   "id": "github:liyupi/ai-guide",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1739425666,
    "pushed_at": 1797584171,
@@ -699,7 +699,7 @@
   },
   "id": "github:datawhalechina/easy-vibe",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1766940328,
    "pushed_at": 1797477659,
@@ -734,7 +734,7 @@
   },
   "id": "github:coleam00/context-engineering-intro",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1751457287,
    "pushed_at": 1773663239,
@@ -778,7 +778,7 @@
   },
   "id": "github:lnkiai/m3e-canvas",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1788323794,
    "pushed_at": 1796124119,
@@ -843,7 +843,7 @@
   },
   "id": "github:zai-org/GLM-5",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1770625022,
    "pushed_at": 1798084794,
@@ -886,7 +886,7 @@
   },
   "id": "github:datawhalechina/vibe-vibe",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1764325829,
    "pushed_at": 1777549798,
@@ -921,7 +921,7 @@
   },
   "id": "github:zarazhangrui/codebase-to-course",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1774214701,
    "pushed_at": 1774895169,
@@ -963,7 +963,7 @@
   },
   "id": "github:tiann/hapi",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1766573081,
    "pushed_at": 1798690307,
@@ -1005,7 +1005,7 @@
   },
   "id": "github:cloudflare/vibesdk",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1756134451,
    "pushed_at": 1797910605,
@@ -1040,7 +1040,7 @@
   },
   "id": "github:Vincentwei1021/mg-styles-15",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1790934186,
    "pushed_at": 1798011390,
@@ -1100,7 +1100,7 @@
   },
   "id": "github:Leonxlnx/escapement",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1794176953,
    "pushed_at": 1794177025,
@@ -1159,7 +1159,7 @@
   },
   "id": "github:matthewthedude/rallybench",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1797942559,
    "pushed_at": 1798324653,
@@ -1209,7 +1209,7 @@
   },
   "id": "github:ledbetterljoshua/functional-emotions-video",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1790180543,
    "pushed_at": 1790180567,
@@ -1259,7 +1259,7 @@
   },
   "id": "github:basharmokdad/papercut",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1792682343,
    "pushed_at": 1795359134,
@@ -1319,7 +1319,7 @@
   },
   "id": "github:mariovirgili/WonderSwanColor-AI_Translation",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1790702333,
    "pushed_at": 1798664291,
@@ -1388,7 +1388,7 @@
   },
   "id": "github:AmirSbss/spotlight",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1791010602,
    "pushed_at": 1791831691,
@@ -1457,7 +1457,7 @@
   },
   "id": "github:jamesbaughnd/twitch-clip-miner",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1777338541,
    "pushed_at": 1777381547,
@@ -1500,7 +1500,7 @@
   },
   "id": "github:V1999B/tidepool",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1786915987,
    "pushed_at": 1787007274,
@@ -1560,7 +1560,7 @@
   },
   "id": "github:murathany7/reel-studio",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1793653306,
    "pushed_at": 1798556046,
@@ -1628,7 +1628,7 @@
   },
   "id": "github:op7418/guizang-game-skill",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1794414534,
    "pushed_at": 1794421351,
@@ -1679,7 +1679,7 @@
   },
   "id": "github:zonghaoyuan/infiplot",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1780368570,
    "pushed_at": 1783480443,
@@ -1729,7 +1729,7 @@
   },
   "id": "github:SpicyMarinara/rpg-companion-sillytavern",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1760393356,
    "pushed_at": 1787991133,
@@ -1785,7 +1785,7 @@
   },
   "id": "github:gary149/h3-game-sprites",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1786994979,
    "pushed_at": 1786995301,
@@ -1845,7 +1845,7 @@
   },
   "id": "github:ejones/llama-journey",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1701741728,
    "pushed_at": 1744722696,
@@ -1902,7 +1902,7 @@
   },
   "id": "github:cosmoart/quiz-game",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1674689278,
    "pushed_at": 1707445003,
@@ -1961,7 +1961,7 @@
   },
   "id": "github:PHUMWIWAT/3d-inflate",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1796607616,
    "pushed_at": 1796987642,
@@ -2029,7 +2029,7 @@
   },
   "id": "github:Void8Bit/Pixel-Perfect-AI-Art-Converter",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1741165664,
    "pushed_at": 1749538552,
@@ -2093,7 +2093,7 @@
   },
   "id": "github:Nicozwy/AIGTD-Survey",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1722244321,
    "pushed_at": 1740793606,
@@ -2136,7 +2136,7 @@
   },
   "id": "github:nedlir/telegram-randomizer",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1598245387,
    "pushed_at": 1598543854,
@@ -2179,7 +2179,7 @@
   },
   "id": "github:e2b-dev/fragments",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1720643492,
    "pushed_at": 1797894049,
@@ -2244,7 +2244,7 @@
   },
   "id": "github:Hugo-Dz/spritefusion-pixel-snapper",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1763992565,
    "pushed_at": 1792492251,
@@ -2313,7 +2313,7 @@
   },
   "id": "github:emrealtindag/ai-path",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1794611095,
    "pushed_at": 1798573711,
@@ -2347,7 +2347,7 @@
   },
   "id": "github:veloplanner/map-matrix",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1731839737,
    "pushed_at": 1733080978,
@@ -2416,7 +2416,7 @@
   },
   "id": "github:David-Lor/ThisPersonDoesNotExistAPI",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1550441411,
    "pushed_at": 1708884481,
@@ -2480,7 +2480,7 @@
   },
   "id": "github:Zafirmk/BytePods",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1681701772,
    "pushed_at": 1688846239,
@@ -2540,7 +2540,7 @@
   },
   "id": "github:easyeda/using-easyeda-cli-to-design-pcb-with-ai",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1796178876,
    "pushed_at": 1796308532,
@@ -2600,7 +2600,7 @@
   },
   "id": "github:rayst-inc/gradients",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1667371499,
    "pushed_at": 1712278628,
@@ -2653,7 +2653,7 @@
   },
   "id": "github:BenchCouncil/AIGCBench",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1704623087,
    "pushed_at": 1706625571,
@@ -2698,7 +2698,7 @@
   },
   "id": "github:JayJayBinks/infinite-tales-rpg",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1722070469,
    "pushed_at": 1781380990,
@@ -2753,7 +2753,7 @@
   },
   "id": "github:Shubhamsaboo/awesome-llm-apps",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1714368625,
    "pushed_at": 1798675769,
@@ -2796,7 +2796,7 @@
   },
   "id": "github:dwgx/WindsurfAPI",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1775727725,
    "pushed_at": 1798621480,
@@ -2830,7 +2830,7 @@
   },
   "id": "github:Niraj-Lunavat/Artificial-Intelligence",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1554120734,
    "pushed_at": 1798516790,
@@ -2873,7 +2873,7 @@
   },
   "id": "github:agentgg-dev/agentgg",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1778637895,
    "pushed_at": 1796791284,
@@ -2916,7 +2916,7 @@
   },
   "id": "github:darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1712833845,
    "pushed_at": 1798464624,
@@ -2959,7 +2959,7 @@
   },
   "id": "github:AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1740995381,
    "pushed_at": 1794822357,
@@ -3002,7 +3002,7 @@
   },
   "id": "github:agamm/awesome-ai-sre",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1772564832,
    "pushed_at": 1796497730,
@@ -3036,7 +3036,7 @@
   },
   "id": "github:WackyGem/Fleur",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1783098528,
    "pushed_at": 1791548206,
@@ -3105,7 +3105,7 @@
   },
   "id": "github:DefamationStation/Retrochat-v2",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1719054403,
    "pushed_at": 1752426044,
@@ -3165,7 +3165,7 @@
   },
   "id": "github:hang-in/tunaFlow",
   "collected_at": "2026-12-31 00:38:43",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1774473644,
    "pushed_at": 1798267913,
@@ -3227,7 +3227,7 @@
   },
   "id": "bilibili:BV1JzmfzqEFm",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797508025,
    "age_basis": "pubdate"
@@ -3262,7 +3262,7 @@
   },
   "id": "bilibili:BV1iQ2CzJEK2",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798630394,
    "age_basis": "pubdate"
@@ -3313,7 +3313,7 @@
   },
   "id": "bilibili:BV17H26zVEbp",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798594593,
    "age_basis": "pubdate"
@@ -3348,7 +3348,7 @@
   },
   "id": "bilibili:BV1nj26z2Exj",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798596601,
    "age_basis": "pubdate"
@@ -3399,7 +3399,7 @@
   },
   "id": "bilibili:BV1i12rz1Ews",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798617594,
    "age_basis": "pubdate"
@@ -3450,7 +3450,7 @@
   },
   "id": "bilibili:BV1L921zoEr7",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798642482,
    "age_basis": "pubdate"
@@ -3501,7 +3501,7 @@
   },
   "id": "bilibili:BV1rfUCzaELv",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797957764,
    "age_basis": "pubdate"
@@ -3552,7 +3552,7 @@
   },
   "id": "bilibili:BV1KwkszTE2H",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1796389986,
    "age_basis": "pubdate"
@@ -3603,7 +3603,7 @@
   },
   "id": "bilibili:BV1FYU7zsEVT",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797689336,
    "age_basis": "pubdate"
@@ -3654,7 +3654,7 @@
   },
   "id": "bilibili:BV1o3xs6wEWU",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1793516400,
    "age_basis": "pubdate"
@@ -3705,7 +3705,7 @@
   },
   "id": "bilibili:BV1g2UfzdETc",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797838167,
    "age_basis": "pubdate"
@@ -3756,7 +3756,7 @@
   },
   "id": "bilibili:BV1dGUAzrEeL",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797307556,
    "age_basis": "pubdate"
@@ -3806,7 +3806,7 @@
   },
   "id": "bilibili:BV1yVUVzDEoi",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797674400,
    "age_basis": "pubdate"
@@ -3841,7 +3841,7 @@
   },
   "id": "bilibili:BV1wNL9zCEfy",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1745644337,
    "age_basis": "pubdate"
@@ -3876,7 +3876,7 @@
   },
   "id": "bilibili:BV1Kt1ZzuEdF",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798447517,
    "age_basis": "pubdate"
@@ -3927,7 +3927,7 @@
   },
   "id": "bilibili:BV1ookCz3Eeg",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1796298873,
    "age_basis": "pubdate"
@@ -3978,7 +3978,7 @@
   },
   "id": "bilibili:BV197411V7bR",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1581546499,
    "age_basis": "pubdate"
@@ -4013,7 +4013,7 @@
   },
   "id": "bilibili:BV1oMSTz9EUo",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798191064,
    "age_basis": "pubdate"
@@ -4048,7 +4048,7 @@
   },
   "id": "bilibili:BV1vF1Mz5EEz",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1796208900,
    "age_basis": "pubdate"
@@ -4083,7 +4083,7 @@
   },
   "id": "bilibili:BV14oUPzhEsm",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797323117,
    "age_basis": "pubdate"
@@ -4118,7 +4118,7 @@
   },
   "id": "bilibili:BV1AHDuBoE2S",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1775315965,
    "age_basis": "pubdate"
@@ -4153,7 +4153,7 @@
   },
   "id": "bilibili:BV1TayVYvEmQ",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1729499568,
    "age_basis": "pubdate"
@@ -4188,7 +4188,7 @@
   },
   "id": "bilibili:BV1Yhb66LEaF",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1787033545,
    "age_basis": "pubdate"
@@ -4223,7 +4223,7 @@
   },
   "id": "bilibili:BV1ecSYzsEem",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798196400,
    "age_basis": "pubdate"
@@ -4258,7 +4258,7 @@
   },
   "id": "bilibili:BV17E2Kz7E8C",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798536565,
    "age_basis": "pubdate"
@@ -4293,7 +4293,7 @@
   },
   "id": "bilibili:BV1Dw2yzkEW2",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798623329,
    "age_basis": "pubdate"
@@ -4328,7 +4328,7 @@
   },
   "id": "bilibili:BV1Dn2CzrERr",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798635500,
    "age_basis": "pubdate"
@@ -4363,7 +4363,7 @@
   },
   "id": "bilibili:BV1ai2kzrEYe",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798609192,
    "age_basis": "pubdate"
@@ -4414,7 +4414,7 @@
   },
   "id": "bilibili:BV1gz2kzzEHb",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798609947,
    "age_basis": "pubdate"
@@ -4449,7 +4449,7 @@
   },
   "id": "bilibili:BV1ei2yzJEPQ",
   "collected_at": "2026-12-31 00:38:57",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798631100,
    "age_basis": "pubdate"
@@ -4501,8 +4501,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520243.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -4533,7 +4533,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520127.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798631516,
    "age_basis": "pubdate"
@@ -4566,7 +4566,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520116.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798625608,
    "age_basis": "pubdate"
@@ -4599,7 +4599,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520106.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798618157,
    "age_basis": "pubdate"
@@ -4632,7 +4632,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520099.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798617129,
    "age_basis": "pubdate"
@@ -4665,7 +4665,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520088.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798611208,
    "age_basis": "pubdate"
@@ -4698,7 +4698,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520085.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798610788,
    "age_basis": "pubdate"
@@ -4731,7 +4731,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520070.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798537432,
    "age_basis": "pubdate"
@@ -4763,7 +4763,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520049.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798536050,
    "age_basis": "pubdate"
@@ -4797,7 +4797,7 @@
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520043.html",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798531100,
    "age_basis": "pubdate"
@@ -4835,7 +4835,7 @@
   },
   "id": "modelscope:Paradise999/minimax-h3-context-ir",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1791793360,
    "updated_at": 1791795328,
@@ -4887,7 +4887,7 @@
   },
   "id": "modelscope:gongjy/MiniMind",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1725201525,
    "updated_at": 1776686609,
@@ -4949,7 +4949,7 @@
   },
   "id": "modelscope:s1322672086/GPT-SoVITS-V2",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1740108736,
    "updated_at": 1780589838,
@@ -4990,7 +4990,7 @@
   },
   "id": "modelscope:FunAudioLLM/Fun-ASR-Nano",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1765368592,
    "updated_at": 1765969042,
@@ -5052,7 +5052,7 @@
   },
   "id": "modelscope:HuanJue/Krea-2-Turbo",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1783310373,
    "updated_at": 1787624028,
@@ -5109,7 +5109,7 @@
   },
   "id": "modelscope:youyoujun/cosyvoice-chat",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1797419768,
    "updated_at": 1797690775,
@@ -5170,7 +5170,7 @@
   },
   "id": "modelscope:lf3000y/krea-studio",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1798016706,
    "updated_at": 1798536482,
@@ -5216,11 +5216,16 @@
   "url": "https://www.modelscope.cn/studios/GYuannn/one-sentence-film",
   "title": "一句话出片",
   "author": "GYuannn",
+  "timestamps": {
+   "created_at": 1796733106,
+   "updated_at": 1796888699,
+   "age_basis": "updated_at"
+  },
   "summary": "输入一句场景，自动扩写提示词、合成配乐与画面并拼接成片；文本模型真实调用，音视频本地合成。",
   "cover": "https://resources.modelscope.cn/cover-presets/studio/D5_icon1_middle.jpg",
   "stats": {
    "stars": 0,
-   "visits": 286
+   "visits": 335
   },
   "extra": {
    "tags": [
@@ -5234,13 +5239,8 @@
    "creative_pick": true
   },
   "id": "modelscope:GYuannn/one-sentence-film",
-  "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1796733106,
-   "updated_at": 1796888699,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -5295,7 +5295,7 @@
   },
   "id": "modelscope:BadToBest/BadToBest",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1721184163,
    "updated_at": 1757582642,
@@ -5355,7 +5355,7 @@
   },
   "id": "modelscope:JerryWuModelScope/hunyuan3d-server",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1772371351,
    "updated_at": 1773401145,
@@ -5401,7 +5401,7 @@
   },
   "id": "modelscope:wwwzhouhui/AI-video-Replicate",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1767182308,
    "updated_at": 1768105555,
@@ -5468,7 +5468,7 @@
   },
   "id": "modelscope:henjicc/ChatTTS",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1716924993,
    "updated_at": 1716977088,
@@ -5539,7 +5539,7 @@
   },
   "id": "modelscope:Q1131Q/Ziyu-AIGC-Visual-Prompt-Workspace",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1798299297,
    "updated_at": 1798299347,
@@ -5613,7 +5613,7 @@
   },
   "id": "modelscope:WordArt/WordArt",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -5670,7 +5670,7 @@
   },
   "id": "modelscope:iic/studio_anytext",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1703732925,
    "updated_at": 1764083928,
@@ -5729,7 +5729,7 @@
   },
   "id": "modelscope:gswyhq/GLM-ASR-Nano-2512",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1765985251,
    "updated_at": 1788191150,
@@ -5790,7 +5790,7 @@
   },
   "id": "modelscope:lf3000y/fasth3-studio",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1798256188,
    "updated_at": 1798349468,
@@ -5854,7 +5854,7 @@
   },
   "id": "modelscope:amphion/maskgct",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1730118126,
    "updated_at": 1730189077,
@@ -5906,7 +5906,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_cc53d329-f8cb-4ca6-ad8f-e5b0fd18b39a.png",
   "stats": {
    "stars": 5,
-   "visits": 320
+   "visits": 327
   },
   "extra": {
    "tags": [
@@ -5919,8 +5919,8 @@
    "creative_pick": true
   },
   "id": "modelscope:j2655240019/Character-Continuity",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -5975,7 +5975,7 @@
   },
   "id": "modelscope:MrpotatoooL/amd-gpu-192g-100h-record",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1798308010,
    "updated_at": 1798308336,
@@ -6013,7 +6013,7 @@
   },
   "id": "modelscope:zhanghui0112/cosyvoice-tts",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1795681057,
    "updated_at": 1795690444,
@@ -6071,7 +6071,7 @@
   },
   "id": "modelscope:Genius-Society/phoebe_chubby",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1775733637,
    "updated_at": 1783326385,
@@ -6095,11 +6095,16 @@
   "url": "https://www.modelscope.cn/studios/gswyhq/LongCat-Video",
   "title": "龙猫视频生成",
   "author": "gswyhq",
+  "timestamps": {
+   "created_at": 1779843595,
+   "updated_at": 1798702359,
+   "age_basis": "updated_at"
+  },
   "summary": "模型来源：https://www.modelscope.cn/models/meituan-longcat/LongCat-Video-Avatar-1.5；代码来源：https://github.com/meituan-longcat/LongCat-Video",
   "cover": "https://resources.modelscope.cn/cover-presets/studio/B5_icon1_middle.jpg",
   "stats": {
    "stars": 4,
-   "visits": 4326
+   "visits": 4395
   },
   "extra": {
    "tags": [],
@@ -6108,13 +6113,8 @@
    "creative_pick": true
   },
   "id": "modelscope:gswyhq/LongCat-Video",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1779843595,
-   "updated_at": 1798592237,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -6172,7 +6172,7 @@
   },
   "id": "modelscope:xmy20121210/ai-3d-generator",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1784249783,
    "updated_at": 1789381145,
@@ -6235,7 +6235,7 @@
   },
   "id": "modelscope:xiaobaibai030/Anima-Image",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1794292249,
    "updated_at": 1797600796,
@@ -6292,7 +6292,7 @@
   },
   "id": "modelscope:skippp0/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1765040021,
    "updated_at": 1765040030,
@@ -6356,7 +6356,7 @@
   },
   "id": "modelscope:Plutos/ComfyUI-OpenVINO",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1791995881,
    "updated_at": 1792604493,
@@ -6414,7 +6414,7 @@
   },
   "id": "modelscope:Hardwell/hardwell_face_fusion_light_release",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1719118848,
    "updated_at": 1796092917,
@@ -6477,7 +6477,7 @@
   },
   "id": "modelscope:jonathanfu/MiniMaxH3VideoPromptStudio-TutuAI",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1786098082,
    "updated_at": 1786109853,
@@ -6539,7 +6539,7 @@
   },
   "id": "modelscope:ttwwwaa/ChatTTS_Speaker",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1718373057,
    "updated_at": 1720013567,
@@ -6607,7 +6607,7 @@
   },
   "id": "bilibili:BV1vF411W7rD",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -6640,7 +6640,7 @@
   },
   "id": "bilibili:BV12L411c7YB",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1642141494,
    "age_basis": "pubdate"
@@ -6677,7 +6677,7 @@
   },
   "id": "bilibili:BV1zG4y1G7mB",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1670124593,
    "age_basis": "pubdate"
@@ -6714,7 +6714,7 @@
   },
   "id": "bilibili:BV1Q14y1V71G",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1667727843,
    "age_basis": "pubdate"
@@ -6756,7 +6756,7 @@
   },
   "id": "bilibili:BV1bACZzBEaQ",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6809,7 +6809,7 @@
   },
   "id": "bilibili:BV1QFCxznE1b",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -6857,7 +6857,7 @@
   },
   "id": "bilibili:BV1j8mDzrEJJ",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797425705,
    "age_basis": "pubdate"
@@ -6894,7 +6894,7 @@
   },
   "id": "bilibili:BV1LhUpzcEgB",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797736934,
    "age_basis": "pubdate"
@@ -6931,7 +6931,7 @@
   },
   "id": "bilibili:BV1Q34y1F7FN",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1701009923,
    "age_basis": "pubdate"
@@ -6968,7 +6968,7 @@
   },
   "id": "bilibili:BV1KPmZzkE5a",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797518896,
    "age_basis": "pubdate"
@@ -7005,7 +7005,7 @@
   },
   "id": "bilibili:BV1j32FzZEW4",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798466739,
    "age_basis": "pubdate"
@@ -7042,7 +7042,7 @@
   },
   "id": "bilibili:BV13gU7zgELc",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797693569,
    "age_basis": "pubdate"
@@ -7084,7 +7084,7 @@
   },
   "id": "bilibili:BV1oJCkzrEqi",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -7132,7 +7132,7 @@
   },
   "id": "bilibili:BV12Rk9zWEYE",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1796654767,
    "age_basis": "pubdate"
@@ -7169,7 +7169,7 @@
   },
   "id": "bilibili:BV1n11tzLEj6",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1795786614,
    "age_basis": "pubdate"
@@ -7221,7 +7221,7 @@
   },
   "id": "bilibili:BV1XCUBzTEvm",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797651112,
    "age_basis": "pubdate"
@@ -7274,7 +7274,7 @@
   },
   "id": "bilibili:BV1yJCDzCESr",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -7307,7 +7307,7 @@
   },
   "id": "bilibili:BV19JSFzAEDy",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797832951,
    "age_basis": "pubdate"
@@ -7359,7 +7359,7 @@
   },
   "id": "bilibili:BV1tcUazkE2x",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797586229,
    "age_basis": "pubdate"
@@ -7407,7 +7407,7 @@
   },
   "id": "bilibili:BV1HhSxzQEyE",
   "collected_at": "2026-12-31 01:07:22",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798110041,
    "age_basis": "pubdate"
@@ -7444,7 +7444,7 @@
   },
   "id": "bilibili:BV18xU5zaEy9",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1797682710,
    "age_basis": "pubdate"
@@ -7481,7 +7481,7 @@
   },
   "id": "bilibili:BV1ya2CzAEUW",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798628662,
    "age_basis": "pubdate"
@@ -7518,7 +7518,7 @@
   },
   "id": "modelscope:Artiprocher/Qwen-Image-2.1-Turbo",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1796645417,
    "updated_at": 1796645526,
@@ -7576,7 +7576,7 @@
   },
   "id": "modelscope:wanghengli1995/CosyVoice2-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1782275349,
    "updated_at": 1783147218,
@@ -7633,7 +7633,7 @@
   },
   "id": "modelscope:Qwen/Qwen3-TTS-Voice-Design",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1765960097,
    "updated_at": 1767512790,
@@ -7695,7 +7695,7 @@
   },
   "id": "modelscope:jimoyapi/CosyVoice2-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1787206910,
    "updated_at": 1787301119,
@@ -7752,7 +7752,7 @@
   },
   "id": "modelscope:iic/ClearerVoice-Studio",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1736930183,
    "updated_at": 1751530934,
@@ -7804,11 +7804,16 @@
   "url": "https://www.modelscope.cn/studios/AI-ModelScope/deepseek-playground",
   "title": "DeepSeek-R1 游乐场",
   "author": "xishan01",
+  "timestamps": {
+   "created_at": 1739247100,
+   "updated_at": 1750323584,
+   "age_basis": "updated_at"
+  },
   "summary": "基于ModelScope API-Inference搭建的DeepSeek-R1系列模型体验。也可复制该创空间，配置您自己的“MODELSCOPE_API_KEY”使用。",
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_517522a9-a6cc-4be7-b52a-d0a0a327db7a.png",
   "stats": {
    "stars": 384,
-   "visits": 422668
+   "visits": 422744
   },
   "extra": {
    "tags": [],
@@ -7817,13 +7822,8 @@
    "creative_pick": true
   },
   "id": "modelscope:AI-ModelScope/deepseek-playground",
-  "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1739247100,
-   "updated_at": 1750323584,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -7880,7 +7880,7 @@
   },
   "id": "modelscope:iic/InspireMusic",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1730192938,
    "updated_at": 1740016828,
@@ -7950,7 +7950,7 @@
   },
   "id": "modelscope:Jinngood/omnivoice-voice-clone1123V2",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1795405549,
    "updated_at": 1795405575,
@@ -8020,7 +8020,7 @@
   },
   "id": "modelscope:Jinngood/omnivoice-voice-clone1123",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1795402318,
    "updated_at": 1795402342,
@@ -8082,7 +8082,7 @@
   },
   "id": "modelscope:jay7451/Fun-CosyVoice3-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1783236914,
    "updated_at": 1783236942,
@@ -8149,7 +8149,7 @@
   },
   "id": "modelscope:aiboycoder/fix_photo",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1737370702,
    "updated_at": 1766837676,
@@ -8207,7 +8207,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_14894c3b-d703-44f2-89f3-2b5d74211dfd.jpg",
   "stats": {
    "stars": 7,
-   "visits": 558
+   "visits": 566
   },
   "extra": {
    "tags": [
@@ -8225,8 +8225,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Connor4AI/Dreamorph",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -8269,7 +8269,7 @@
   },
   "id": "modelscope:Devilworld/MiniMax-H3-NF4",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1787119271,
    "updated_at": 1787211910,
@@ -8324,7 +8324,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/B5_icon3_middle.jpg",
   "stats": {
    "stars": 13,
-   "visits": 2424
+   "visits": 2461
   },
   "extra": {
    "tags": [],
@@ -8333,8 +8333,8 @@
    "creative_pick": true
   },
   "id": "modelscope:gswyhq/MiniMax-Music3",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -8386,7 +8386,7 @@
   },
   "id": "modelscope:Ghoulclaw/Fun-CosyVoice3-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1784552907,
    "updated_at": 1784552985,
@@ -8445,7 +8445,7 @@
   },
   "id": "modelscope:ad121212/CosyVoice2-0.5B",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1781354072,
    "updated_at": 1781354109,
@@ -8516,7 +8516,7 @@
   },
   "id": "modelscope:Q1131Q/3D-Camera-Movement-Simulator",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -8570,7 +8570,7 @@
   },
   "id": "bilibili:BV1u2421c7nG",
   "collected_at": "2026-12-31 01:16:41",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1707217863,
    "age_basis": "pubdate"
@@ -8613,7 +8613,7 @@
   },
   "id": "modelscope:ACCC1380/Anima_V1",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1779783799,
    "updated_at": 1797272986,
@@ -8676,7 +8676,7 @@
   },
   "id": "modelscope:Qwen/Qwen3-TTS-Demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1758541515,
    "updated_at": 1765177912,
@@ -8743,7 +8743,7 @@
   },
   "id": "modelscope:huawei-bayerlab/windowseat-reflection-removal",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1768294525,
    "updated_at": 1789302299,
@@ -8805,7 +8805,7 @@
   },
   "id": "modelscope:AI-ModelScope/SANA1.5_1.6B_1024px_diffusers-demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1779435721,
    "updated_at": 1781607105,
@@ -8858,7 +8858,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_7f41a066-6687-4c79-8014-609b2da2cbc4.jpg",
   "stats": {
    "stars": 0,
-   "visits": 937
+   "visits": 950
   },
   "extra": {
    "tags": [
@@ -8872,8 +8872,8 @@
    "creative_pick": true
   },
   "id": "modelscope:wwwzlzw/amd-rocm-comfyui-lab",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -8936,7 +8936,7 @@
   },
   "id": "modelscope:michaelgmh/ai-video-agent",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1795757768,
    "updated_at": 1796108527,
@@ -8998,7 +8998,7 @@
   },
   "id": "modelscope:YEYIstart/gpt-sovits-tts",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1795186260,
    "updated_at": 1795263250,
@@ -9056,7 +9056,7 @@
   },
   "id": "modelscope:DreamStarPaint/IndexTTS-2.5",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1788385828,
    "updated_at": 1788424112,
@@ -9122,7 +9122,7 @@
   },
   "id": "modelscope:AI-ModelScope/Nucleus-Image-demo-3",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1776682623,
    "updated_at": 1781607105,
@@ -9186,7 +9186,7 @@
   },
   "id": "modelscope:cuijiale66666/cosyvoice3-tts",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1797621796,
    "updated_at": 1797639444,
@@ -9229,11 +9229,16 @@
   "url": "https://www.modelscope.cn/studios/gswyhq/HeartMuLa",
   "title": "HeartMuLa歌曲生成",
   "author": "gswyhq",
+  "timestamps": {
+   "created_at": 1768964800,
+   "updated_at": 1798704418,
+   "age_basis": "updated_at"
+  },
   "summary": "来源：https://github.com/HeartMuLa/heartlib",
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_9ae02aad-371e-493e-bade-7c2ad7006d6b.png",
   "stats": {
-   "stars": 149,
-   "visits": 16035
+   "stars": 151,
+   "visits": 16098
   },
   "extra": {
    "tags": [],
@@ -9242,13 +9247,8 @@
    "creative_pick": true
   },
   "id": "modelscope:gswyhq/HeartMuLa",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1768964800,
-   "updated_at": 1798072915,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -9287,11 +9287,16 @@
   "url": "https://www.modelscope.cn/studios/AgentScope/PiccoloPlayground",
   "title": "Piccolo 决策模型",
   "author": "XinjiMai",
+  "timestamps": {
+   "created_at": 1793855425,
+   "updated_at": 1798647150,
+   "age_basis": "updated_at"
+  },
   "summary": "Explore Piccolo through interactive games, decision tasks, and agent workflows.",
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_545b6c42-4f15-4b09-a699-e7da92953faa.png",
   "stats": {
-   "stars": 132,
-   "visits": 8609
+   "stars": 133,
+   "visits": 8703
   },
   "extra": {
    "tags": [],
@@ -9300,13 +9305,8 @@
    "creative_pick": true
   },
   "id": "modelscope:AgentScope/PiccoloPlayground",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1793855425,
-   "updated_at": 1798647150,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -9361,7 +9361,7 @@
   },
   "id": "modelscope:wumingyong0/Automated_video_generation",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1788658486,
    "updated_at": 1789138223,
@@ -9426,7 +9426,7 @@
   },
   "id": "modelscope:maoyou10/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1797182440,
    "updated_at": 1797182459,
@@ -9491,7 +9491,7 @@
   },
   "id": "modelscope:lispking/text-to-video",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1786180984,
    "updated_at": 1786264535,
@@ -9554,7 +9554,7 @@
   },
   "id": "modelscope:ByteDance/Hyper-FLUX-8Steps-LoRA",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1724809745,
    "updated_at": 1724818084,
@@ -9614,7 +9614,7 @@
   },
   "id": "modelscope:AI-ModelScope/privacy-filter",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1777014618,
    "updated_at": 1781607105,
@@ -9673,7 +9673,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_205b2fa6-e142-4995-84c2-2c7dde22aae3.png",
   "stats": {
    "stars": 8,
-   "visits": 1507
+   "visits": 1521
   },
   "extra": {
    "tags": [],
@@ -9682,8 +9682,8 @@
    "creative_pick": true
   },
   "id": "modelscope:AI-ModelScope/LongCat-Video-Avatar-1.6",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -9738,7 +9738,7 @@
   },
   "id": "modelscope:MCG-NJU/VideoJev-Demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1792163824,
    "updated_at": 1792399588,
@@ -9800,7 +9800,7 @@
   },
   "id": "modelscope:langshining/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1798030624,
    "updated_at": 1798030639,
@@ -9859,7 +9859,7 @@
   },
   "id": "modelscope:Iresina/ClearerVoice-Studio",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1782708300,
    "updated_at": 1782708465,
@@ -9920,7 +9920,7 @@
   },
   "id": "modelscope:VAST-AI-Research/TripoSplat-Demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1780391698,
    "updated_at": 1781607105,
@@ -9991,7 +9991,7 @@
   },
   "id": "modelscope:hzp2000itb/suxin-light-demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1792050384,
    "updated_at": 1792128883,
@@ -10050,7 +10050,7 @@
   },
   "id": "modelscope:AI-ModelScope/SeFi-Image-5B-Base-demo",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1783316780,
    "updated_at": 1783317297,
@@ -10115,7 +10115,7 @@
   },
   "id": "modelscope:geyide/AutoMovieAgent-SelfFeedback",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1788866182,
    "updated_at": 1789010308,
@@ -10179,7 +10179,7 @@
   },
   "id": "modelscope:Wan-AI/Wan2.2-Animate",
   "collected_at": "2026-12-31 01:21:34",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1758197129,
    "updated_at": 1789117743,
@@ -10245,7 +10245,7 @@
   },
   "id": "modelscope:Major-TOM/EarthEmbeddingExplorer",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1774423189,
    "updated_at": 1789010763,
@@ -10307,7 +10307,7 @@
   },
   "id": "bilibili:BV1C4UQzxEAT",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798042907,
    "age_basis": "pubdate"
@@ -10362,7 +10362,7 @@
   },
   "id": "github:blader/humanizer",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1768714215,
    "pushed_at": 1798641710,
@@ -10423,7 +10423,7 @@
   },
   "id": "github:daytonaio/daytona",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1707207680,
    "pushed_at": 1798617886,
@@ -10483,7 +10483,7 @@
   },
   "id": "github:JuneYaooo/rea-video",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1793290501,
    "pushed_at": 1798644592,
@@ -10544,7 +10544,7 @@
   },
   "id": "github:miqdadbadjuber/anti-slop",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1786098596,
    "pushed_at": 1798422563,
@@ -10614,7 +10614,7 @@
   },
   "id": "github:jamez-bondos/awesome-gpt4o-images",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1744558488,
    "pushed_at": 1748226733,
@@ -10674,7 +10674,7 @@
   },
   "id": "github:nraiden/cofounder",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1726705675,
    "pushed_at": 1731098823,
@@ -10744,7 +10744,7 @@
   },
   "id": "github:goodrain/rainbond",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1509874419,
    "pushed_at": 1798643926,
@@ -10798,7 +10798,7 @@
   },
   "id": "github:laylavish/uBlockOrigin-HUGE-AI-Blocklist",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1703967704,
    "pushed_at": 1759447560,
@@ -10868,7 +10868,7 @@
   },
   "id": "github:erkamyaman/unslop-anything",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1794253353,
    "pushed_at": 1798691852,
@@ -10937,7 +10937,7 @@
   },
   "id": "github:HugoBlox/hugo-theme-academic-cv",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1511300821,
    "pushed_at": 1798341559,
@@ -10993,7 +10993,7 @@
   },
   "id": "modelscope:Q802323/smarthr-ai-demo",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1797921680,
    "updated_at": 1798553077,
@@ -11048,7 +11048,7 @@
   },
   "id": "modelscope:Hydrenry/nankai-shansong",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -11078,7 +11078,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_2745fd55-60ad-4359-bc9a-6cc843585040.png",
   "stats": {
    "stars": 426,
-   "visits": 87856
+   "visits": 87891
   },
   "extra": {
    "tags": [],
@@ -11087,8 +11087,8 @@
    "creative_pick": true
   },
   "id": "modelscope:vigen/cv_dreamoving_cosplay",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11142,7 +11142,7 @@
   },
   "id": "modelscope:icebergyang/AnimeGen_T2V",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -11201,7 +11201,7 @@
   },
   "id": "modelscope:mm1102/music_web",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1797347014,
    "updated_at": 1797438079,
@@ -11228,11 +11228,16 @@
   "url": "https://www.modelscope.cn/studios/Cyberparticle/Rareworld",
   "title": "世界模拟器",
   "author": "Cyberparticle",
+  "timestamps": {
+   "created_at": 1721026390,
+   "updated_at": 1724224446,
+   "age_basis": "updated_at"
+  },
   "summary": "对一个有趣的虚拟世界长期模拟，验证确定性但不可预测的复杂系统涌现现象",
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_7ba806d5-09ac-4229-a8f0-1595daf0d883.png",
   "stats": {
    "stars": 20,
-   "visits": 16750
+   "visits": 16777
   },
   "extra": {
    "tags": [
@@ -11248,13 +11253,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Cyberparticle/Rareworld",
-  "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1721026390,
-   "updated_at": 1724224446,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11289,11 +11289,16 @@
   "url": "https://www.modelscope.cn/studios/YEYIstart/shouye-nightwatch-upload",
   "title": "守夜",
   "author": "YEYIstart",
+  "timestamps": {
+   "created_at": 1795258801,
+   "updated_at": 1795619662,
+   "age_basis": "updated_at"
+  },
   "summary": "一款夜视监控值班题材的恐怖游戏：你要盯着六路红外监控，找出画面里「和刚才不一样」的地方，然后提交报告；漏判与误判累计三次，今晚就结束了。手机端已做适配，支持双指缩放。直接开玩：https://yeyistart-shouye-nightwatch-upload.ms.show/",
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_b2037c46-ad0a-4ea6-90d0-a6e8dd12070d.png",
   "stats": {
    "stars": 3,
-   "visits": 897
+   "visits": 956
   },
   "extra": {
    "tags": [
@@ -11305,13 +11310,8 @@
    "creative_pick": true
   },
   "id": "modelscope:YEYIstart/shouye-nightwatch-upload",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1795258801,
-   "updated_at": 1795619662,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -11358,7 +11358,7 @@
   },
   "id": "modelscope:amap_cvlab/abot-world-0",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1784176530,
    "updated_at": 1785740112,
@@ -11404,7 +11404,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_df1d4fe6-09e8-4a90-ac60-e903aed4ad1a.png",
   "stats": {
    "stars": 81,
-   "visits": 37857
+   "visits": 37878
   },
   "extra": {
    "tags": [],
@@ -11413,8 +11413,8 @@
    "creative_pick": true
   },
   "id": "modelscope:Genius-Society/hoyoMusic",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -11475,7 +11475,7 @@
   },
   "id": "modelscope:MiniMax/minimax-music3",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1787110742,
    "updated_at": 1787129061,
@@ -11532,7 +11532,7 @@
   },
   "id": "modelscope:walkinglab/hands-on-modern-rl-experiment01-cartpole",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1786511056,
    "updated_at": 1787251399,
@@ -11589,7 +11589,7 @@
   },
   "id": "modelscope:AI-ModelScope/tessera-pixel-studio",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -11652,7 +11652,7 @@
   },
   "id": "modelscope:icebergyang/lingbot-world",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -11706,7 +11706,7 @@
   },
   "id": "modelscope:FlowerCry/RVCv2demo",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1698485937,
    "updated_at": 1698553595,
@@ -11751,7 +11751,7 @@
   },
   "id": "modelscope:FunAudioLLM/Fun-CosyVoice3-0.5B",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1765278394,
    "updated_at": 1781607105,
@@ -11824,7 +11824,7 @@
   },
   "id": "modelscope:antsipan/ming-uniaudio-demo",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -11879,7 +11879,7 @@
   },
   "id": "modelscope:fangmin/qwen3-vl-8b-demo",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1784709300,
    "updated_at": 1785231015,
@@ -11941,7 +11941,7 @@
   },
   "id": "modelscope:stepfun-ai/step3-vl-10b",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1768812184,
    "updated_at": 1781607105,
@@ -11988,7 +11988,7 @@
   },
   "id": "modelscope:AI-ModelScope/LightOnOCR-3-Demo",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1791886146,
    "updated_at": 1791944696,
@@ -12045,7 +12045,7 @@
   },
   "id": "modelscope:PAI/EasyAnimate",
   "collected_at": "2026-12-31 01:27:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1716866241,
    "updated_at": 1737512780,
@@ -12096,13 +12096,13 @@
   "author": "specmatic",
   "timestamps": {
    "created_at": 1584365587,
-   "pushed_at": 1798724383,
+   "pushed_at": 1798819403,
    "age_basis": "created_at"
   },
   "summary": "Shift-left API Integration | Auto-fix integration drift before integration. Specmatic turns API specifications into executable contracts, continuously verifying that every change made by AI coding agents and engineers stays true to the desired behaviour. Ship AI-ready APIs 10x faster, from intent to implementation, with Spec-Driven API Development.",
   "cover": "https://opengraph.githubassets.com/1/specmatic/specmatic",
   "stats": {
-   "stars": 408,
+   "stars": 409,
    "forks": 63,
    "lang": "Kotlin"
   },
@@ -12119,8 +12119,8 @@
    ]
   },
   "id": "github:specmatic/specmatic",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12172,8 +12172,8 @@
   "summary": "GalaxyQuest: Super Mario Galaxy in VR on Meta Quest 3, a native port built on the Petari decompilation. Bring your own game files. 100% made by AI (Claude Opus 5.5 in Claude Code).",
   "cover": "https://opengraph.githubassets.com/1/bigmak94/GalaxyQuest",
   "stats": {
-   "stars": 159,
-   "forks": 25,
+   "stars": 160,
+   "forks": 26,
    "lang": "C++"
   },
   "extra": {
@@ -12188,8 +12188,8 @@
    ]
   },
   "id": "github:bigmak94/GalaxyQuest",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12238,8 +12238,8 @@
    "topics": []
   },
   "id": "github:xiaotianfotos/presentations_by_ai",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12284,7 +12284,7 @@
   "author": "terryds",
   "timestamps": {
    "created_at": 1794459841,
-   "pushed_at": 1798260254,
+   "pushed_at": 1798806609,
    "age_basis": "created_at"
   },
   "summary": "A gallery of art made by AI agents. One art, one prompt.",
@@ -12298,8 +12298,8 @@
    "topics": []
   },
   "id": "github:terryds/awesomeslop",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12357,8 +12357,8 @@
    ]
   },
   "id": "github:me2resh/agent-decision-record",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12409,8 +12409,8 @@
    "topics": []
   },
   "id": "github:chr0m1ng/syncextpack",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12473,8 +12473,8 @@
    ]
   },
   "id": "github:derive-to/derive",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12543,8 +12543,8 @@
    ]
   },
   "id": "github:skiesfr/universal-username-checker",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12593,8 +12593,8 @@
    "topics": []
   },
   "id": "github:evangrubbs/ai-reaper-plugins",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12652,8 +12652,8 @@
    ]
   },
   "id": "github:Swift2025/edrawmax-diagrams-skill",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12716,7 +12716,7 @@
   },
   "id": "modelscope:vigen/DreaMoving_Phantom",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -12759,11 +12759,16 @@
   "url": "https://www.modelscope.cn/studios/gmm2009/mother-identification-survey",
   "title": "母亲识别能力调查",
   "author": "gmm2009",
+  "timestamps": {
+   "created_at": 1798041793,
+   "updated_at": 1798042135,
+   "age_basis": "updated_at"
+  },
   "summary": "原创中文心理恐怖互动问卷游戏，支持手机和电脑游玩。故事及调查内容均为虚构，无需提供真实个人信息。",
   "cover": "https://resources.modelscope.cn/cover-presets/studio/D1_icon4_middle.jpg",
   "stats": {
    "stars": 0,
-   "visits": 1084
+   "visits": 1212
   },
   "extra": {
    "tags": [],
@@ -12772,13 +12777,8 @@
    "creative_pick": true
   },
   "id": "modelscope:gmm2009/mother-identification-survey",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1798041793,
-   "updated_at": 1798042135,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12810,11 +12810,16 @@
   "url": "https://www.modelscope.cn/studios/zuiqingfeng6/topic2song",
   "title": "点题成曲·一句话生成AI歌曲",
   "author": "zuiqingfeng6",
+  "timestamps": {
+   "created_at": 1790832902,
+   "updated_at": 1790834360,
+   "age_basis": "updated_at"
+  },
   "summary": "输入一句话主题，自动作词→MiniMax-Music3演唱生成→自动质检，产出完整歌曲+结构化提示词四件套。模板作词零依赖，可选智谱Key升级LLM作词脑。",
   "cover": "https://resources.modelscope.cn/cover-presets/studio/B5_icon4_middle.jpg",
   "stats": {
    "stars": 2,
-   "visits": 861
+   "visits": 885
   },
   "extra": {
    "tags": [
@@ -12829,13 +12834,8 @@
    "creative_pick": true
   },
   "id": "modelscope:zuiqingfeng6/topic2song",
-  "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1790832902,
-   "updated_at": 1790834360,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -12889,7 +12889,7 @@
   },
   "id": "modelscope:isabelasantos92/anime-layer-separator",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1797595034,
    "updated_at": 1797597103,
@@ -12947,7 +12947,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_1319907f-e315-45e3-a553-ef6fb938f887.png",
   "stats": {
    "stars": 79,
-   "visits": 9064
+   "visits": 9076
   },
   "extra": {
    "tags": [],
@@ -12956,8 +12956,8 @@
    "creative_pick": true
   },
   "id": "modelscope:hicicada/MusicBench",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -13022,7 +13022,7 @@
   },
   "id": "modelscope:songge176/hybrid-cu-engine-demo",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -13074,7 +13074,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/B3_icon1_middle.jpg",
   "stats": {
    "stars": 0,
-   "visits": 6356
+   "visits": 6371
   },
   "extra": {
    "tags": [],
@@ -13083,8 +13083,8 @@
    "creative_pick": true
   },
   "id": "modelscope:blackfacedhan/play_buddy_studio",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13119,7 +13119,7 @@
   },
   "id": "modelscope:Alibaba-DT/Logics-Parsing",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1757408885,
    "updated_at": 1789960602,
@@ -13169,7 +13169,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/C3_icon4_middle.jpg",
   "stats": {
    "stars": 2,
-   "visits": 286
+   "visits": 296
   },
   "extra": {
    "tags": [],
@@ -13178,8 +13178,8 @@
    "creative_pick": true
   },
   "id": "modelscope:hankxie/lsai-world-sim",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13220,7 +13220,7 @@
   "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_01214af9-ab8f-4563-8d27-f1a9cd1618fe.jpg",
   "stats": {
    "stars": 4,
-   "visits": 2097
+   "visits": 2133
   },
   "extra": {
    "tags": [
@@ -13234,8 +13234,8 @@
    "creative_pick": true
   },
   "id": "modelscope:listimulate/ai-video-generator",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -13296,7 +13296,7 @@
   },
   "id": "modelscope:mcchengquanx/text-to-video",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1786332209,
    "updated_at": 1786332227,
@@ -13358,7 +13358,7 @@
   },
   "id": "modelscope:icebergyang/Anima-2.9B",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1787208767,
    "updated_at": 1787279703,
@@ -13420,7 +13420,7 @@
   },
   "id": "modelscope:TujiaNLP/tujia-llm-demo",
   "collected_at": "2026-12-31 01:50:23",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1794722544,
    "updated_at": 1797939386,
@@ -13479,7 +13479,7 @@
   },
   "id": "modelscope:nv-community/LocateAnything",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -13540,7 +13540,7 @@
   },
   "id": "modelscope:iic/multi-style_portrait_stylization",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1667214158,
    "updated_at": 1715672126,
@@ -13597,7 +13597,7 @@
   },
   "id": "bilibili:BV1BW4y1s7vW",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13639,7 +13639,7 @@
   },
   "id": "bilibili:BV11B4y1r7ba",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13683,7 +13683,7 @@
   },
   "id": "bilibili:BV1A3411D7YJ",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13726,7 +13726,7 @@
   },
   "id": "bilibili:BV1LT4y1b7qm",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13771,7 +13771,7 @@
   },
   "id": "bilibili:BV1Rb4y1P7RJ",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13817,7 +13817,7 @@
   },
   "id": "bilibili:BV11bgA6jEy7",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -13862,7 +13862,7 @@
   },
   "id": "bilibili:BV1TRywzJEo4",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -13911,7 +13911,7 @@
   },
   "id": "bilibili:BV17xiqBoEVL",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -13965,7 +13965,7 @@
   },
   "id": "bilibili:BV1vw6mBZEtG",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14013,7 +14013,7 @@
   },
   "id": "bilibili:BV1DwU1zEEVE",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14065,7 +14065,7 @@
   },
   "id": "bilibili:BV1t5SczxEau",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14118,7 +14118,7 @@
   },
   "id": "bilibili:BV15Ts26HERu",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14169,7 +14169,7 @@
   },
   "id": "bilibili:BV1FLU8zsEkD",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14220,7 +14220,7 @@
   },
   "id": "bilibili:BV1DjGs6QED3",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14272,7 +14272,7 @@
   },
   "id": "bilibili:BV1sJGX6WEaJ",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14318,7 +14318,7 @@
   },
   "id": "bilibili:BV18SPKeBEmr",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -14374,7 +14374,7 @@
   },
   "id": "bilibili:BV1cBFrzBEbb",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14424,7 +14424,7 @@
   },
   "id": "bilibili:BV1FcWg6dEpa",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14468,7 +14468,7 @@
   },
   "id": "bilibili:BV1bzsV6nEM6",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14512,7 +14512,7 @@
   },
   "id": "bilibili:BV1aNWm6UEeC",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14563,7 +14563,7 @@
   },
   "id": "bilibili:BV1aj411f7a6",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14609,7 +14609,7 @@
   },
   "id": "bilibili:BV19iLv6bEKh",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14661,7 +14661,7 @@
   },
   "id": "bilibili:BV1czgW6cEK2",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14708,7 +14708,7 @@
   },
   "id": "bilibili:BV1CF8K6aE3u",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14754,7 +14754,7 @@
   },
   "id": "bilibili:BV1HA8K68Exs",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14798,7 +14798,7 @@
   },
   "id": "bilibili:BV1yxr9B8EjY",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14850,7 +14850,7 @@
   },
   "id": "bilibili:BV1v5gz6aEbB",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -14902,7 +14902,7 @@
   },
   "id": "bilibili:BV14m411f7iy",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14948,7 +14948,7 @@
   },
   "id": "bilibili:BV1om5az6E1C",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -14992,7 +14992,7 @@
   },
   "id": "bilibili:BV1Qt7X61Enn",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15036,7 +15036,7 @@
   },
   "id": "bilibili:BV1stsZ6iESz",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15088,7 +15088,7 @@
   },
   "id": "bilibili:BV16Y4y137jT",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15134,7 +15134,7 @@
   },
   "id": "bilibili:BV14csm65EXF",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15185,7 +15185,7 @@
   },
   "id": "bilibili:BV1beM76pEBL",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15227,7 +15227,7 @@
   },
   "id": "bilibili:BV1RGxszrENT",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15271,7 +15271,7 @@
   },
   "id": "bilibili:BV1j3hd6wE1w",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15323,7 +15323,7 @@
   },
   "id": "bilibili:BV1iRtA6gEuc",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15366,7 +15366,7 @@
   },
   "id": "bilibili:BV1PYYo6XEW9",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15417,7 +15417,7 @@
   },
   "id": "bilibili:BV1K1ut6UEEc",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15468,7 +15468,7 @@
   },
   "id": "bilibili:BV1WPsn6tEWM",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15513,7 +15513,7 @@
   },
   "id": "bilibili:BV1oSyJz1EiC",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15556,7 +15556,7 @@
   },
   "id": "bilibili:BV1uT4y1P7CX",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15604,7 +15604,7 @@
   },
   "id": "bilibili:BV1yf4y1R7mU",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15649,7 +15649,7 @@
   },
   "id": "bilibili:BV1HCqYBXEFx",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15692,7 +15692,7 @@
   },
   "id": "bilibili:BV1h1421k7WA",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -15736,7 +15736,7 @@
   },
   "id": "bilibili:BV1RiSMzWE3a",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15789,7 +15789,7 @@
   },
   "id": "bilibili:BV1vvUVziEht",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15843,7 +15843,7 @@
   },
   "id": "bilibili:BV16p1fzhEea",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15890,7 +15890,7 @@
   },
   "id": "bilibili:BV1eg2Ez3Eea",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1798385145,
    "age_basis": "pubdate"
@@ -15944,7 +15944,7 @@
   },
   "id": "bilibili:BV11opYepEzE",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -15996,7 +15996,7 @@
   },
   "id": "bilibili:BV1ZT4Ce3E62",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16045,7 +16045,7 @@
   },
   "id": "bilibili:BV1S4xSzME2u",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -16091,7 +16091,7 @@
   },
   "id": "bilibili:BV1PvxizxEuL",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -16136,7 +16136,7 @@
   },
   "id": "bilibili:BV1Pg4q6LEWZ",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16188,7 +16188,7 @@
   },
   "id": "bilibili:BV1dPXNBzE8A",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16240,7 +16240,7 @@
   },
   "id": "bilibili:BV19323BqEPf",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [
@@ -16285,7 +16285,7 @@
   },
   "id": "bilibili:BV1VRHr6AEZ6",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16337,7 +16337,7 @@
   },
   "id": "bilibili:BV1sUohBgEUU",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16386,7 +16386,7 @@
   },
   "id": "bilibili:BV1RN2EBREJb",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -16432,7 +16432,7 @@
   },
   "id": "bilibili:BV1wosL62EdE",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16482,7 +16482,7 @@
   },
   "id": "bilibili:BV1vQybzKEhr",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16533,7 +16533,7 @@
   },
   "id": "bilibili:BV19BPZzjEKi",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16584,7 +16584,7 @@
   },
   "id": "bilibili:BV1f12sBDEfS",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -16629,7 +16629,7 @@
   },
   "id": "bilibili:BV1hrW367Emp",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16678,7 +16678,7 @@
   },
   "id": "bilibili:BV1b2AbzsEXD",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16727,7 +16727,7 @@
   },
   "id": "bilibili:BV1v2Ht6cERH",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16779,7 +16779,7 @@
   },
   "id": "bilibili:BV1amdJB7EzS",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16829,7 +16829,7 @@
   },
   "id": "bilibili:BV1aoqJBiEdU",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16878,7 +16878,7 @@
   },
   "id": "bilibili:BV1ubyYzBE28",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -16924,7 +16924,7 @@
   },
   "id": "bilibili:BV1EPDSBhEtv",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -16976,7 +16976,7 @@
   },
   "id": "bilibili:BV1pqopB1EqM",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17024,7 +17024,7 @@
   },
   "id": "bilibili:BV1dEsX6TEGx",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17074,7 +17074,7 @@
   },
   "id": "bilibili:BV1wbySBXEeL",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17126,7 +17126,7 @@
   },
   "id": "bilibili:BV142rpByE78",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17171,7 +17171,7 @@
   },
   "id": "bilibili:BV1m7ddBCELw",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17220,7 +17220,7 @@
   },
   "id": "bilibili:BV1yyuA6GENb",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17272,7 +17272,7 @@
   },
   "id": "bilibili:BV1HHQiBvEh3",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17320,7 +17320,7 @@
   },
   "id": "bilibili:BV1T8J66CEEu",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17372,7 +17372,7 @@
   },
   "id": "bilibili:BV1AShE66E61",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17416,7 +17416,7 @@
   },
   "id": "bilibili:BV1ZdbP6HEkk",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17461,7 +17461,7 @@
   },
   "id": "bilibili:BV1w18J6uESe",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17505,7 +17505,7 @@
   },
   "id": "bilibili:BV12Lxj64Ejt",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17557,7 +17557,7 @@
   },
   "id": "bilibili:BV1WwYb6gEY3",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17602,7 +17602,7 @@
   },
   "id": "bilibili:BV1JmsnzMEQ1",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17648,7 +17648,7 @@
   },
   "id": "bilibili:BV1aJa869EaJ",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17699,7 +17699,7 @@
   },
   "id": "bilibili:BV1Adno6REXP",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17751,7 +17751,7 @@
   },
   "id": "bilibili:BV14zHV6zE9m",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17804,7 +17804,7 @@
   },
   "id": "bilibili:BV11iSazrEFu",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17854,7 +17854,7 @@
   },
   "id": "bilibili:BV146swzcEEZ",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17899,7 +17899,7 @@
   },
   "id": "bilibili:BV17Ps56PEg2",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -17949,7 +17949,7 @@
   },
   "id": "bilibili:BV14x476YE6e",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -17993,7 +17993,7 @@
   },
   "id": "bilibili:BV1M6Kr6UEtK",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18042,7 +18042,7 @@
   },
   "id": "bilibili:BV1FGaw6REvq",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18093,7 +18093,7 @@
   },
   "id": "bilibili:BV1ufx86vEe3",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18145,7 +18145,7 @@
   },
   "id": "bilibili:BV1nuWq6NENC",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18195,7 +18195,7 @@
   },
   "id": "bilibili:BV1RLxs6bEJW",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -18241,7 +18241,7 @@
   },
   "id": "bilibili:BV1vDuQ6aEnd",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18288,7 +18288,7 @@
   },
   "id": "bilibili:BV1Lzywz8EVM",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18335,7 +18335,7 @@
   },
   "id": "bilibili:BV1dJ6vBoEYP",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18387,7 +18387,7 @@
   },
   "id": "bilibili:BV1xHRfByEh3",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18439,7 +18439,7 @@
   },
   "id": "bilibili:BV1V69xB8EJD",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18486,7 +18486,7 @@
   },
   "id": "bilibili:BV1YQCFzSEz7",
   "collected_at": "2026-12-31 02:16:50",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "pubdate": 1796729279,
    "age_basis": "pubdate"
@@ -18539,7 +18539,7 @@
   },
   "id": "bilibili:BV1B42gztEGN",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18586,7 +18586,7 @@
   },
   "id": "bilibili:BV1NpSGzSENj",
   "collected_at": "2026-12-31 21:33:21",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18613,11 +18613,16 @@
   "url": "https://www.modelscope.cn/studios/vftfnn/vftdream",
   "title": "vftdream",
   "author": "vftfnn",
+  "timestamps": {
+   "created_at": 1780366169,
+   "updated_at": 1798852737,
+   "age_basis": "updated_at"
+  },
   "summary": "",
   "cover": "https://resources.modelscope.cn/cover-presets/studio/C2_icon5_middle.jpg",
   "stats": {
-   "stars": 3,
-   "visits": 29958
+   "stars": 4,
+   "visits": 30053
   },
   "extra": {
    "tags": [
@@ -18630,13 +18635,8 @@
    "creative_pick": true
   },
   "id": "modelscope:vftfnn/vftdream",
-  "collected_at": "2026-12-31 05:04:45",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1780366169,
-   "updated_at": 1798708242,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -18670,7 +18670,7 @@
   "cover": "https://resources.modelscope.cn/cover-presets/studio/B1_icon5_middle.jpg",
   "stats": {
    "stars": 6,
-   "visits": 1284
+   "visits": 1311
   },
   "extra": {
    "tags": [
@@ -18686,8 +18686,8 @@
    "creative_pick": true
   },
   "id": "modelscope:syxppp/SoulX-Singer-Free",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18727,7 +18727,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_03b63d99-bc58-4b1f-83e9-e29222928fca.png",
   "stats": {
    "stars": 75,
-   "visits": 40646
+   "visits": 40668
   },
   "extra": {
    "tags": [
@@ -18738,8 +18738,8 @@
    "creative_pick": true
   },
   "id": "modelscope:songkey/HelloMeme",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "liveness": {
    "signals": {},
    "hard_verdict": "",
@@ -18775,11 +18775,16 @@
   "url": "https://www.modelscope.cn/studios/zz652008382pixel/wan-video",
   "title": "Wan2.2 TI2V-5B 视频生成",
   "author": "zz652008382pixel",
+  "timestamps": {
+   "created_at": 1798352896,
+   "updated_at": 1798366899,
+   "age_basis": "updated_at"
+  },
   "summary": "基于 Wan-AI/Wan2.2-TI2V-5B-Diffusers 的图文生视频 Gradio 应用，支持文生视频与图生视频，Apache License 2.0。",
   "cover": "https://resources.modelscope.cn/cover-presets/studio/D1_icon2_middle.jpg",
   "stats": {
    "stars": 0,
-   "visits": 104
+   "visits": 191
   },
   "extra": {
    "tags": [],
@@ -18788,13 +18793,8 @@
    "creative_pick": true
   },
   "id": "modelscope:zz652008382pixel/wan-video",
-  "collected_at": "2026-12-31 05:04:45",
-  "last_seen": "2027-01-01 02:58:14",
-  "timestamps": {
-   "created_at": 1798352896,
-   "updated_at": 1798366899,
-   "age_basis": "updated_at"
-  },
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -18842,7 +18842,7 @@
   },
   "id": "modelscope:dyxbeudhd123/old_photo_restoration",
   "collected_at": "2026-12-31 05:04:45",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1794185638,
    "updated_at": 1794185642,
@@ -18892,7 +18892,7 @@
   },
   "id": "modelscope:AI-ModelScope/laya-demo",
   "collected_at": "2026-12-31 05:04:45",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1789898063,
    "updated_at": 1789899454,
@@ -18947,7 +18947,7 @@
   },
   "id": "modelscope:kandinskylab/Kandinsky-ImageSR-2.0-Demo",
   "collected_at": "2026-12-31 05:04:45",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "timestamps": {
    "created_at": 1796009915,
    "updated_at": 1796022760,
@@ -18992,8 +18992,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520277.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19032,8 +19032,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520260.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19078,7 +19078,7 @@
   },
   "id": "modelscope:oneheart/xinchun-360-4k",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -19125,7 +19125,7 @@
   },
   "id": "modelscope:yyc9494740/music",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -19175,7 +19175,7 @@
   },
   "id": "modelscope:Moderndream/qwen-prompt-lab",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -19227,7 +19227,7 @@
   },
   "id": "modelscope:iic/role_play_chat",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -19267,7 +19267,7 @@
   "cover": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_f7c10939-12bf-4b22-a99a-8fbdcfe75e38.jpg",
   "stats": {
    "stars": 48,
-   "visits": 48893
+   "visits": 48923
   },
   "extra": {
    "tags": [],
@@ -19276,8 +19276,8 @@
    "creative_pick": true
   },
   "id": "modelscope:chostem/ancient_Chinese_text_generator",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -19331,7 +19331,7 @@
   },
   "id": "modelscope:Q1131Q/LumiStudio-3D",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -19379,7 +19379,7 @@
   },
   "id": "modelscope:ModelBulider/HivisionIDPhoto",
   "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": true,
    "ai_attributes": [
@@ -19421,8 +19421,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520408.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19459,8 +19459,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520409.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19500,8 +19500,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520392.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19541,8 +19541,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520348.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19579,8 +19579,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520322.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19618,8 +19618,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520317.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19658,8 +19658,8 @@
    ]
   },
   "id": "qbitai:https://www.qbitai.com/2026/12/520306.html",
-  "collected_at": "2027-01-01 02:58:14",
-  "last_seen": "2027-01-01 02:58:14",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
   "llm": {
    "relevant": false,
    "ai_attributes": [],
@@ -19674,6 +19674,257 @@
    ],
    "fun_score": 2,
    "category_group": "其他",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "RapidAI/RapidDoc",
+  "url": "https://www.modelscope.cn/studios/RapidAI/RapidDoc",
+  "title": "RapidDoc",
+  "author": "hzkitty",
+  "timestamps": {
+   "created_at": 1764069607,
+   "updated_at": 1798383228,
+   "age_basis": "updated_at"
+  },
+  "summary": "A one-stop, open-source, high-quality data extraction tool that supports converting Office to Markdown and JSON.",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_b96f5299-8bae-4432-b246-7ddd83e4f13a.png",
+  "stats": {
+   "stars": 7,
+   "visits": 8752
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "RapidAI",
+   "creative_pick": true
+  },
+  "id": "modelscope:RapidAI/RapidDoc",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "数据提取"
+   ],
+   "ai_evidence": "A one-stop, open-source, high-quality data extraction tool",
+   "title_zh": "RapidDoc - 一站式开源高质量数据提取工具",
+   "summary_zh": "RapidDoc 是一款开源的数据提取工具，支持将 Office 文档转换为 Markdown 和 JSON 格式，提供便捷的数据处理能力。",
+   "category": "生产力工具",
+   "tags": [
+    "开源",
+    "数据提取",
+    "办公工具"
+   ],
+   "fun_score": 6,
+   "category_group": "工具",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "drunkencat/SeedVR2-GGUF",
+  "url": "https://www.modelscope.cn/studios/drunkencat/SeedVR2-GGUF",
+  "title": "SeedVR2-GGUF",
+  "author": "drunkencat",
+  "timestamps": {
+   "created_at": 1765347840,
+   "updated_at": 1765352306,
+   "age_basis": "updated_at"
+  },
+  "summary": "",
+  "cover": "https://resources.modelscope.cn/cover-presets/studio/C3_icon3_middle.jpg",
+  "stats": {
+   "stars": 5,
+   "visits": 1462
+  },
+  "extra": {
+   "tags": [],
+   "status": "Running",
+   "ns": "drunkencat",
+   "creative_pick": true
+  },
+  "id": "modelscope:drunkencat/SeedVR2-GGUF",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "虚拟现实"
+   ],
+   "ai_evidence": "SeedVR2-GGUF",
+   "title_zh": "SeedVR2-GGUF",
+   "summary_zh": "SeedVR2-GGUF 是一个虚拟现实应用，由 drunkencat 创建，目前运行状态良好，具有创意选择标记。",
+   "category": "实验",
+   "tags": [
+    "虚拟现实",
+    "AI创作"
+   ],
+   "fun_score": 7,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "google/magenta-realtime-2-demo",
+  "url": "https://www.modelscope.cn/studios/google/magenta-realtime-2-demo",
+  "title": "magenta-realtime-2实时音乐生成",
+  "author": "Jz02070540",
+  "timestamps": {
+   "created_at": 1780987609,
+   "updated_at": 1781607105,
+   "age_basis": "updated_at"
+  },
+  "summary": "",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_f5aab922-3617-4272-8356-365ae0120ad0.png",
+  "stats": {
+   "stars": 60,
+   "visits": 9371
+  },
+  "extra": {
+   "tags": [
+    "music-generation",
+    "magenta",
+    "realtime",
+    "webgpu",
+    "onnx",
+    "audio-generation"
+   ],
+   "status": "Running",
+   "ns": "google",
+   "creative_pick": true
+  },
+  "id": "modelscope:google/magenta-realtime-2-demo",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "音乐生成"
+   ],
+   "ai_evidence": "实时音乐生成",
+   "title_zh": "Magenta-实时音乐生成",
+   "summary_zh": "Magenta 是一个实时音乐生成工具，由 AI 制作，可以在线体验。",
+   "category": "音乐",
+   "tags": [
+    "音乐生成",
+    "Magenta",
+    "实时",
+    "WebGPU",
+    "ONNX"
+   ],
+   "fun_score": 8,
+   "category_group": "作品",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "a837226547/ComfyUI_AgentMovieProductionWorkflowArchitecture",
+  "url": "https://www.modelscope.cn/studios/a837226547/ComfyUI_AgentMovieProductionWorkflowArchitecture",
+  "title": "ComfyUI 电影生产工作流架构Agent",
+  "author": "a837226547",
+  "timestamps": {
+   "created_at": 1787911594,
+   "updated_at": 1789640377,
+   "age_basis": "updated_at"
+  },
+  "summary": "AI电影生产Agent —— 基于ModelScope的多智能体电影创作系统。从创意大纲到成片输出的全流程自动化：1. 创意Agent：生成高概念故事方向2. 剧本Agent：自动拆解18段分镜剧本3. 视觉Agent：批量生成角色设定板与关键帧4. 动效Agent：图生视频批量生成片段5. 后期Agent：自动拼接、字幕、配乐技术栈：Qwen大模型 + Seedream文生图 + 图生视频模型 + Gradio界面适用：科幻短片、MV、概念预告片的快速工业化生",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_4ace4a60-a296-420a-8387-dc1b614b1236.png",
+  "stats": {
+   "stars": 17,
+   "visits": 22104
+  },
+  "extra": {
+   "tags": [
+    "AI电影",
+    "多Agent"
+   ],
+   "status": "Running",
+   "ns": "a837226547",
+   "creative_pick": true
+  },
+  "id": "modelscope:a837226547/ComfyUI_AgentMovieProductionWorkflowArchitecture",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "AI电影",
+    "多Agent"
+   ],
+   "ai_evidence": "AI电影生产Agent —— 基于ModelScope的多智能体电影创作系统。",
+   "title_zh": "ComfyUI 电影生产工作流架构Agent",
+   "summary_zh": "这是一个基于ModelScope的多智能体电影创作系统，从创意大纲到成片输出全流程自动化，包括创意、剧本、视觉、动效和后期等环节。",
+   "category": "开发工具",
+   "tags": [
+    "AI电影",
+    "多Agent"
+   ],
+   "fun_score": 8,
+   "category_group": "工具",
+   "_model": "glm-4-flash"
+  },
+  "status": "pending_review"
+ },
+ {
+  "source": "modelscope",
+  "source_id": "Qwen/Qwen3.5-Omni-Online-Demo",
+  "url": "https://www.modelscope.cn/studios/Qwen/Qwen3.5-Omni-Online-Demo",
+  "title": "Qwen3.5-Omni 全模态模型在线展示",
+  "author": "VoyagerX",
+  "timestamps": {
+   "created_at": 1773890902,
+   "updated_at": 1781607105,
+   "age_basis": "updated_at"
+  },
+  "summary": "",
+  "cover": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_de986c15-478f-46d5-b042-533c419d5cdf.png",
+  "stats": {
+   "stars": 62,
+   "visits": 36613
+  },
+  "extra": {
+   "tags": [
+    "audio",
+    "video",
+    "image",
+    "understanding",
+    "generation"
+   ],
+   "status": "Running",
+   "ns": "Qwen",
+   "creative_pick": true
+  },
+  "id": "modelscope:Qwen/Qwen3.5-Omni-Online-Demo",
+  "collected_at": "2027-01-02 02:47:26",
+  "last_seen": "2027-01-02 02:47:26",
+  "llm": {
+   "relevant": true,
+   "ai_attributes": [
+    "音频生成",
+    "视频生成",
+    "图像生成",
+    "理解"
+   ],
+   "ai_evidence": "音频, 视频, 图像, 理解, 生成",
+   "title_zh": "Qwen3.5-Omni 全模态模型在线展示",
+   "summary_zh": "VoyagerX开发的Qwen3.5-Omni全模态模型，支持音频、视频、图像等多种模态的生成和理解，提供在线展示体验。",
+   "category": "内容创作工具",
+   "tags": [
+    "全模态模型",
+    "在线体验",
+    "多模态生成",
+    "AI生成内容"
+   ],
+   "fun_score": 8,
+   "category_group": "工具",
    "_model": "glm-4-flash"
   },
   "status": "pending_review"
